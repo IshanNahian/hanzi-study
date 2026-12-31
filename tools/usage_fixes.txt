@@ -1,0 +1,177 @@
+# Corrections to the kinds worked out by build_usage.py, made by reading its results.
+# word kind start-of-meaning|kind start-of-meaning ...     "-" leaves the meaning out, "." leaves it without a kind.
+快 n speed|n rate|a plainspoken|a gratified
+完 a whole|a entire
+或 d might
+者 k (after a verb|k (after a noun|k -er|k -ist
+好 e all right!|d (before a verb)|d (before an adjective|a (of two people)
+黑 a shady|a illegal
+跟 n heel|c and (joining
+该 d probably|r that|r the above
+便 a plain|a informal|a convenient|a opportune|d equivalent
+用 n usefulness
+够 a enough (suff
+参 - unequal|- irregular|- uneven|- not uniform|- varied
+受 v subjected
+两 m some
+满 a full
+分 n one tenth
+己 - sixth|- letter
+同 a like|a same|a similar|a alike
+常 a constant|- general
+活 a alive
+地 u -ly
+来 u hither|- ever since|- for the past|- (between|- (after a round
+惯 a accustomed|v indulge
+但 c but
+把 n handlebar|n handle
+更 n watch
+当 e (onom|e ding dong|v manage|v withstand|p when|p during|a match|a equal|a same|v obstruct|p just at|p on the spot|a at or in the very|a suitable|a adequate|a fitting|a proper
+得 a proper|a suitable|a proud|a contented|a ready|a finished
+讲 n lecture
+手 a convenient|d personal
+过 d too-
+而 c and|c yet|c (indicates
+且 c both
+老 a experienced|a of long|a of the past|a outdated
+量 n measure word
+预 d in advance
+紧 a close at|a near|a short of
+啊 e Ah|e Oh|e Eh|e what|e My!|e uhm|e expression
+空 n air|n sky|a vacant|n space|n leisure|n free time
+红 a red|a revolutionary|n bonus
+间 n room|n section|n gap
+另 a separate
+电 a electric (
+相 d each other|d one another|n fret
+严 - father
+牛 - newton
+这 r this
+既 c both
+加 v (used
+油 a oily|a greasy|a glib
+特 a special|a unique
+区 - small|v distinguish
+论 p per|p by the
+向 n direction|p towards|d shortly|d formerly|d always|d all along|- suitable|- oriented
+连 p including|p (used with|d continuously
+义 a foster|a adopted
+照 p in accordance|n photo|d as requested
+华 a magnificent|a flowery
+亲 n parent|n relative|n marriage|n bride|a related|a first-hand|- in favor|- pro-
+新 - meso
+故 n happening|a intentional|a former|a old|c hence
+将 d will|d shall|d just a|p (introduces|- (Chinese chess
+划 v it pays|v worth
+拿 p (used in
+专 a for a particular|a focused|a special|a particular|a concentrated|n expert
+法 - the Legalists
+样 n manner|n pattern|n way|n appearance|n shape
+倒 a inverted|a upside|a reversed
+毛 a coarse|a young|a raw|a unthinking|a nervous|a scared
+假 a fake|a false|c if
+春 a youthful
+团 a round
+强 a slightly|a best|a better
+开 n carat
+争 - deficient
+医 a medical
+变 n rebellion
+许 - somewhat
+英 - England|a outstanding|n blossom
+头 a leading|a first
+皮 - pico
+被 n quilt|p used to
+掉 . (used
+火 a fiery
+险 n danger
+错 a bad|a interlocking
+合 a whole|n round
+成 e OK!
+才 d just now|d then and
+斤 q catty|q (PRC)|- (HK
+白 a white|d in vain|d free of
+总 - (after a person
+果 a resolute|- if really
+极 a utmost
+食 n eclipse
+品 - fret
+土 a local|a indigenous|- crude opium
+主 a main|n individual
+像 v such as|- image under
+给 v to do sth|p for the benefit
+后 - post-
+打 q (loanword) dozen
+和 p together with
+高 a above|a your
+一 a single|- "one" radical|a entire|a whole|a all; through
+上 a first (of|. (direct
+中 p while (doing|p during
+干 - taken in|a adoptive|a foster|a empty|d futile|d in vain
+克 n gram
+全 a whole|a entire
+出 . (used after
+别 d don't
+到 . (verb comp
+刻 n quarter|- oppressive
+前 a first|a former|- forward|- future|n BC
+动 . (used
+半 a incomplete
+去 a (of a time|. (after a verb
+又 c both
+吧 u ...right?
+周 a weekly|a complete|a all over|a thorough
+哪 r which?
+喂 e hello|e hey
+外 a foreign|a external
+多 a many|a much|a more|a a lot|a too many|a in excess
+大 a big|a large|a great|a eldest|a older
+太 d greatest
+套 - tau
+妳 r you
+子 - ancient
+小 a small|a few|a tiny
+少 d seldom|a few
+就 p (often
+岁 q classifier|q years old
+左 a unorthodox|a differing|a opposite
+差 a not up|a inferior
+往 . (of a train|a past
+挺 a straight|a erect
+收 - in care
+早 a early|e Good
+是 a correct|a right|a true|e (respectful
+最 d (before
+次 a next in|n inferior
+正 a straight|a main|a principal
+没 - drowned
+渴 a thirsty
+熟 a thoroughly|a done|a familiar|a acquainted
+灯 - light
+片 n sheet|a incomplete|a partial|a one-sided
+疼 a (it) hurts|a sore
+真 a real|a true
+短 a short|a brief
+闻 n news
+能 d might
+脏 n viscera
+着 a succeeding|. (after a verb
+行 e all right|e OK!|e will do
+里 f interior|f internal
+话 - dialect
+请 d please
+走 . away
+起 p starting
+越 d the more
+轻 a small in|a unstressed|a neutral
+近 a near
+远 a far|d much
+那 - beautiful
+边 d simultaneously
+长 a long
+热 a hot
+通 a open
+度 n kilowatt
+篇 n sheet
+晚 a late
+起来 . (after a verb|. indicating an upward|. indicating completion|. (after a perception

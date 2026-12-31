@@ -1,0 +1,21 @@
+.DS_Store
+.claude/settings.local.json
+backups/
+
+# Study data and private files: never upload
+hanzi-backup*.json
+*.pdf
+.env*
+.claude/
+
+# Working notes with private details (cleaned-up copies are in notes/)
+CLAUDE.md
+docs/
+
+# Text taken from the textbook PDFs by tools/extract_textbook.html
+basic.json
+inter.json
+
+# Made by tools
+node_modules/
+__pycache__/

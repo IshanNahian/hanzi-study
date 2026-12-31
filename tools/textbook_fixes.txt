@@ -1,0 +1,873 @@
+# Corrections to what tools/extract_textbook.html reads from the two textbooks. Used by build_textbooks.py.
+# lesson|simplified|pinyin|meaning   adds a word the PDF's layout hid, or replaces one that was misread
+# -lesson|simplified                 drops a misread row or a fragment of an example
+# simplified|meaning                 (under [meanings]) wording for words the dictionary lacks or explains badly
+# simplified@pinyin|meaning          the same, for one reading of a character
+# word|meaning                       (under [book]) the book's own meaning, where the PDF reader missed or misread it.
+#                                    Left empty: the book gives none for this entry, so use the ones above.
+# word|meaning                       (under [clearer]) our wording, added after the book's. The word exactly as listed, with any "…".
+# The books' meanings come first (the user's choice). The others are used only where a book gives none.
+
+[basic]
+B-1|广东|Guǎngdōng|
+B-1|台东|Táidōng|Taitung (city in Taiwan)
+B-1|东京|Dōngjīng|
+B-1|北京人|Běijīng rén|person from Beijing
+B-1|广东人|Guǎngdōng rén|person from Guangdong
+B-1|上海人|Shànghǎi rén|person from Shanghai
+B-2|广西|Guǎngxī|
+-B-2|上海
+B-2|上海路|Shànghǎi Lù|Shanghai Road
+B-3|香港|Xiānggǎng|
+-B-3|西安街
+B-3|香山|Xiāng Shān|Fragrant Hills (park in Beijing)
+B-4|北京市|Běijīng Shì|Beijing City
+B-4|广州市|Guǎngzhōu Shì|Guangzhou City
+B-4|河南省|Hénán Shěng|Henan Province
+B-4|河北省|Héběi Shěng|Hebei Province
+B-4|湖南省|Húnán Shěng|Hunan Province
+B-4|湖北省|Húběi Shěng|Hubei Province
+-B-4|山西
+B-4|山西省|Shānxī Shěng|Shanxi Province
+-B-4|四川
+B-4|四川省|Sìchuān Shěng|Sichuan Province
+-1-1|我去你
+-1-4|他好了
+1-4|请坐|qǐng zuò|please sit down
+2-1|中国人|Zhōngguó rén|Chinese person
+2-1|哪国|něiguó|which country
+2-1|哪国人|něiguó rén|person from which country
+2-1|美国|Měiguó|
+-2-1|请你问
+-2-2|我的
+2-2|我的|wǒde|my, mine
+-2-2|她的
+2-2|她的|tāde|her, hers
+2-3|高兴|gāoxìng|
+-2-3|她是
+2-4|先生|xiānsheng|
+2-4|太太|tàitai|
+2-4|小姐|xiǎojiě|
+2-4|中美|Zhōng-Měi|Sino-American, Chinese and American
+2-4|这个|zhèige|this, this one
+3-1|男老师|nánlǎoshī|male teacher
+3-1|女老师|nǚlǎoshī|female teacher
+3-1|哪位|něiwèi|which person (polite)
+3-2|多大|duō dà|how old
+3-2|对不对|duì bu dui|right? is that correct?
+3-3|零|líng|
+3-3|多少钱|duōshǎo qián|how much money
+3-3|两块钱|liǎngkuài qián|two dollars, two yuan
+3-4|一点|yīdiǎn|one o'clock; a little
+3-4|差不多|chàbuduō|
+3-4|十点半|shídiǎn bàn|half past ten
+3-4|三点钟|sāndiǎn zhōng|three o'clock
+3-4|半个钟头|bàn'ge zhōngtóu|half an hour
+3-4|一半一半|yíbàn yíbàn|half and half
+4-1|星期|xīngqī|
+4-1|星期几|xīngqījǐ|which day of the week
+4-1|上个星期|shàngge xīngqī|last week
+4-1|这个星期|zhèige xīngqī|this week
+4-2|什么|shénme|
+-4-2|是的
+4-2|是…的|shì…de|(stresses when, where or how something happened)
+4-2|这么|zhème|
+4-2|那么|nàme|
+4-2|几月|jǐyuè|which month
+4-2|上个月|shàngge yuè|last month
+4-2|十三号|shísānhào|the 13th (of a month); number 13
+4-3|第一|dìyī|
+4-3|第二|dì'èr|
+4-3|第三|dìsān|third
+4-3|第一个|dìyíge|the first one
+4-3|第几次|dìjǐcì|which time (first, second...)
+4-3|来|lái|
+4-3|住|zhù|
+4-4|比较|bǐjiào|
+4-4|有没有|yǒu méiyou|have or not? is there or isn't there?
+4-4|五十万|wǔshíwàn|five hundred thousand
+4-4|三百万|sānbǎiwàn|three million
+5-2|中国饭|Zhōngguó fàn|Chinese food
+5-2|男学生|nánxuésheng|male student
+5-2|女学生|nǚxuésheng|female student
+5-2|大学生|dàxuéshēng|
+5-2|香港中文大学|Xiānggǎng Zhōngwén Dàxué|Chinese University of Hong Kong
+5-2|一点儿|yìdiǎnr|a little, a bit
+5-2|同屋儿|tóngwūr|roommate
+5-2|一半儿|yíbànr|half
+5-3|这边|zhèibian|this side, here
+5-3|一|yāo|one (when reading out numbers)
+5-4|里|lǐ|in, inside
+5-4|里边|lǐbian|
+5-4|里头|lǐtou|
+5-4|哪里|nǎli|where; not at all (reply to praise)
+5-4|右边|yòubian|
+5-4|上面|shàngmian|
+5-4|下个月|xiàge yuè|next month
+5-4|一下儿|yíxiàr|a moment; (softens a verb)
+6-1|男朋友|nánpéngyou|
+6-1|女朋友|nǚpéngyou|
+6-1|几年级|jǐniánjí|which grade (at school)
+6-1|一年级|yīniánjí|first grade
+6-2|对不起|duìbuqǐ|
+6-2|看起来|kànqilai|
+6-2|学起来|xuéqilai|when it comes to learning it
+6-2|还是…好了|háishi…hǎole|it would be better to...
+6-2|这里|zhèli|
+6-2|那里|nàli|
+6-2|哪里|nǎli|
+6-2|儿子|érzi|
+6-2|女儿|nǚ'ér|
+6-2|还可以|hái kěyǐ|not too bad, still OK
+6-3|为什么|wèishénme|
+6-3|因为…所以…|yīnwèi…suǒyǐ…|because..., (so)...
+6-3|台北美国学校|Táiběi Měiguó Xuéxiào|Taipei American School
+6-4|我们家|wǒmen jiā|our family, our home
+-7-1|城里
+7-1|城里|chéngli|in the city
+7-1|城里头|chéng lǐtou|inside the city
+7-1|北京城|Běijīng chéng|the city of Beijing
+7-1|长城|Chángchéng|
+7-1|长城饭店|Chángchéng Fàndiàn|Great Wall Hotel
+7-1|工厂|gōngchǎng|
+7-2|就是说|jiùshi shuō|that is to say
+7-2|中国话|Zhōngguo huà|spoken Chinese
+7-2|广东话|Guǎngdōng huà|Cantonese
+7-2|上海话|Shànghǎi huà|Shanghainese
+7-2|台湾话|Táiwān huà|Taiwanese
+-7-2|有的有的
+7-2|有的…有的…|yǒude…yǒude…|some..., others...
+7-3|还不到|hái bú dào|not yet reached
+7-3|什么时候|shénme shíhou|when, at what time
+7-3|有的时候|yǒude shíhou|sometimes
+-7-3|到去
+7-3|到…来|dào…lái|come to...
+7-3|到…去|dào…qù|go to...
+-7-3|和一起
+7-3|和…一起|hé…yìqǐ|together with...
+7-4|从…来|cóng…lái|come from...
+7-4|…之后|…zhīhòu|after...
+8-1|去…怎么走|qù…zěnme zǒu|how do you get to...
+-8-1|离很
+-8-1|离很近
+8-1|离…很远|lí…hěn yuǎn|far from...
+8-1|离…很近|lí…hěn jìn|close to...
+8-2|汽车公司|qìchē gōngsī|car company
+8-2|首都机场|Shǒudū Jīchǎng|Capital Airport (Beijing)
+8-2|外国人|wàiguó rén|foreigner
+8-2|外国话|wàiguó huà|foreign language
+8-3|打电话|dǎ diànhuà|
+8-3|中文班|Zhōngwén bān|Chinese class
+8-3|司机|sījī|
+8-3|小时|xiǎoshí|
+8-3|怎么|zěnme|
+8-3|上下班时间|shàngxiàbān shíjiān|rush hour, commuting time
+-8-4|行不
+8-4|行不行|xíng bu xíng|is it OK?
+8-4|一件行李|yíjiàn xíngli|a piece of luggage
+8-4|换工作|huàn gōngzuò|change jobs
+8-4|一条路|yìtiáo lù|a road
+-8-4|从到
+8-4|从…到…|cóng…dào…|from...to...
+9-1|和平东路|Hépíng Dōng Lù|Heping East Road
+9-1|日本话|Rìběn huà|spoken Japanese
+9-1|一分钟|yìfēn zhōng|one minute
+9-1|一分钱|yìfēn qián|one cent
+9-2|公共汽车|gōnggòng qìchē|
+9-2|北京站|Běijīng Zhàn|Beijing Railway Station
+-9-2|北京西
+9-2|北京西站|Běijīng Xī Zhàn|Beijing West Railway Station
+9-2|先…然后…|xiān…ránhòu…|first..., then...
+9-2|动物园|dòngwùyuán|
+9-3|一张票|yìzhāng piào|a ticket
+9-3|一毛钱|yìmáo qián|ten cents
+9-4|找着|zhǎozháo|find, manage to find
+9-4|找不着|zhǎobuzháo|
+9-4|中文中心|Zhōngwén zhōngxīn|Chinese language center
+10-1|越来越|yuè lái yuè|
+10-1|越南文|Yuènánwén|written Vietnamese
+10-1|越南话|Yuènán huà|spoken Vietnamese
+10-1|越南人|Yuènán rén|Vietnamese person
+10-1|最高温|zuìgāowēn|highest temperature
+10-1|最高温度|zuì gāo wēndù|highest temperature
+-10-1|最低
+10-1|最低温度|zuì dī wēndù|lowest temperature
+-10-1|从开始
+10-1|从…开始|cóng…kāishǐ|starting from...
+10-2|又…又…|yòu…yòu…|both...and...
+-10-2|不也
+10-2|不…也不…|bù…yě bù…|neither...nor...
+10-2|这么说|zhème shuō|in that case, so you mean
+10-2|热得要死|rède yào sǐ|unbearably hot
+10-3|这样子|zhèiyangzi|like this, this way
+10-3|那样子|nèiyangzi|like that, that way
+10-3|怎么样|zěnmeyàng|
+10-3|好像…的样子|hǎoxiàng…-de yàngzi|it looks as if...
+10-3|走进来|zǒujìnlái|walk in (toward the speaker)
+10-3|走进去|zǒujìnqù|walk in (away from the speaker)
+10-3|毛毛雨|máomaoyǔ|
+10-3|下毛毛雨|xià máomaoyǔ|to drizzle
+10-3|出门|chūmén|
+10-3|出来|chūlái|
+10-3|看出来|kànchūlái|tell by looking, make out
+10-3|看不出来|kànbuchūlái|can't tell by looking
+10-4|出太阳|chū tàiyáng|the sun comes out
+10-4|阳明山|Yángmíng Shān|Yangming Mountain (near Taipei)
+-10-4|的时候
+10-4|…的时候|…-de shíhou|when..., at the time of...
+-10-4|A比BC
+10-4|比|bǐ|than (in comparisons)
+10-4|没有…这么…|méiyou…zhème…|not as...as...
+2-1|都|dōu|all, both
+
+[intermediate]
+12-1|从…起|cóng…qǐ|starting from...
+12-2|外国专家|wàiguo zhuānjiā|foreign expert
+-11-3|来去
+11-3|…来…去|…lái…qù|do something back and forth, all over the place
+-12-4|比得多
+12-4|比…得多|bǐ…de duō|much more...than...
+13-2|进入|jìnrù|
+-13-1|一点也不
+13-1|一点也不…|yìdiǎn yě bù…|not...at all
+-13-2|跟比起来
+13-2|跟…比起来|gēn…bíqilai|compared with...
+-13-2|会的
+13-2|会…的|huì…-de|will (surely), is likely to
+-13-2|和一起
+13-2|和…一起|hé…yìqǐ|together with...
+-13-2|一比一
+13-2|一…比一…|yī…bǐ yī…|more and more with each...
+-13-3|是但是
+13-3|…是…但是…|…shi…dànshi…|it is..., but...
+-13-3|跟一样
+13-3|跟…一样|gēn…yíyàng|the same as...
+13-3|入口|rùkǒu|
+14-2|转系|zhuǎnxì|change departments (at university)
+14-2|公用电话|gōngyòng diànhuà|
+14-3|关系|guānxi|
+14-3|中美关系|Zhōng-Měi guānxi|relations between China and the US
+14-3|没关系|méi guānxi|
+14-3|系|xì|department (of a university)
+-15-2|越越
+15-2|越…越…|yuè…yuè…|the more..., the more...
+-15-3|先再
+15-3|先…再…|xiān…zài…|first..., then...
+15-3|习|Xí|
+15-3|学习|xuéxí|
+16-1|别客气|bié kèqi|don't be polite, you're welcome
+-16-1|满的
+16-1|满…的|mǎn…-de|quite, rather
+16-3|雨量|yǔliàng|
+-16-4|以A代B
+16-4|以…代…|yǐ…dài…|use...in place of...
+17-1|虽然…可是…|suīrán…kěshì…|although..., (still)...
+17-1|虽然…但是…|suīrán…dànshì…|although..., (still)...
+-17-2|一就
+17-2|一…就…|yī…jiù…|as soon as..., (then)...
+17-2|一言为定|yì-yán-wéi-dìng|
+17-3|请留言|qǐng liúyán|please leave a message
+17-4|总领事馆|zǒnglǐngshìguǎn|
+-18-2|一边一边
+18-3|一边…一边…|yìbiān…yìbiān…|do two things at the same time
+18-3|送|sòng|
+18-3|送给|sònggěi|
+19-1|文化交流|wénhuà jiāoliú|cultural exchange
+19-2|还不是…|hái bú shi…|isn't it just...
+-20-2|中华人民
+20-2|中华人民共和国|Zhōnghuá Rénmín Gònghéguó|
+19-2|有一点…|yǒu yìdiǎn…|a bit, somewhat
+19-3|成绩单|chéngjìdān|
+-19-4|代向问好
+19-4|代…向…问好|dài…xiàng…wènhǎo|give someone's regards to someone
+20-3|懂|dǒng|
+20-3|听懂|tīngdǒng|
+20-3|看懂|kàndǒng|
+20-3|人民日报|Rénmín Rìbào|
+20-4|新年快乐|Xīnnián kuàilè|
+-20-4|从来没过
+20-4|从来没…过|cónglái méi…-guo|have never...
+-21-2|对来说
+21-2|对…来说|duì…lái shuō|for..., as far as...is concerned
+21-1|三四八室|sān sì bā shì|Room 348
+21-3|整|zhěng|
+21-3|调整|tiáozhěng|
+-21-4|够的
+21-4|够…的|gòu…-de|quite, rather
+22-2|读研究生|dú yánjiūshēng|do a graduate degree
+22-3|读|dú|
+22-3|读书|dúshū|
+22-3|查字|cházì|look up a character
+22-4|检查|jiǎnchá|
+22-4|查号台|cháhàotái|directory inquiries
+-22-2|非不可
+22-2|非…不可|fēi…bù kě|must, have to
+-15-3|讲笑話
+15-3|讲笑话|jiǎng xiàohua|tell a joke
+-18-4|力氣
+18-4|力气|lìqi|strength, effort
+-22-4|怪的
+22-4|怪…的|guài…-de|rather, pretty
+
+[meanings]
+国语中心|Mandarin language center
+找回来|get back, recover
+跑回去|run back
+跑到|run to
+打中国结|tie a Chinese knot
+修车费|car repair costs
+水电费|water and electricity bill
+老王|Old Wang (friendly form of address)
+老高|Old Gao (friendly form of address)
+小何|Young He (friendly form of address)
+不高|not tall, not high
+太忙|too busy
+不太高|not too tall, not too high
+我走了|I'm off now
+不都|not all
+都不|none, all not
+几位|how many people (polite)
+三位|three people (polite)
+两个|two (of something)
+两位|two people (polite)
+八岁|eight years old
+那个|that, that one
+那位|that person (polite)
+一百|one hundred
+一千|one thousand
+五点|five o'clock
+三刻|three quarters (of an hour)
+差一刻|a quarter to (the hour)
+第一位|the first person (polite)
+来过|have been here before
+去过|have been there before
+一万|ten thousand
+两万|twenty thousand
+不知道|not know; I wonder
+门儿|door
+那边|over there, that side
+哪边|which side, where
+一点事|a small matter to deal with
+这回|this time
+那回|that time
+第一回|the first time
+五八六|586 (an old type of computer chip)
+上小学|go to elementary school
+高一|first year of senior high school
+高二|second year of senior high school
+高三|third year of senior high school
+吃吃看|taste it and see
+大弟弟|the older of one's younger brothers
+大妹|the older of one's younger sisters
+城里|in the city
+几百个|several hundred
+中国字|Chinese character
+北京饭店|Beijing Hotel
+东方人|East Asian person
+南方人|southerner
+北方人|northerner
+南方话|southern dialect
+北方话|northern dialect
+好的|OK, all right
+一件事|a matter, one thing
+换车|change buses or trains
+最低温|lowest temperature
+二十八度|twenty-eight degrees
+所以说|so, that's why
+很少|rarely; very few
+这样|like this, this way
+那样|like that, that way
+东岸|east coast, east bank
+西岸|west coast, west bank
+说错|say it wrong
+解放前|before Liberation (before 1949)
+说完话|finish speaking
+往右转|turn right
+转进来|turn in (toward the speaker)
+我跟你|you and I
+我跟你走|I'm coming with you
+跟…说|say to..., tell...
+跟…讲|say to..., tell...
+我跟你讲|let me tell you
+家具店|furniture store
+左手边|on the left-hand side
+右手边|on the right-hand side
+一会儿见|see you shortly
+找来找去|search everywhere
+怎么也不|not...no matter what
+怎么也没|didn't...no matter what
+讲价钱|haggle over the price
+好了|OK, that's fine; done
+又要了|about to...again
+一根毛|a single hair
+拿好|hold it firmly
+加拿大人|Canadian person
+这种|this kind
+那种|that kind
+哪种|which kind
+一本书|a book
+这些|these
+那些|those
+哪些|which ones
+看报|read the newspaper
+一张纸|a sheet of paper
+半斤|half a jin (250 grams)
+怎么这么|why so..., how come it's so...
+怎么那么|why so..., how come it's so...
+包起来|wrap it up
+北京外国语大学|Beijing Foreign Studies University
+…极了|extremely
+近极了|extremely near
+好极了|excellent, wonderful
+食品店|food store
+比起来|when compared
+和|and, with (Taiwan pronunciation)
+一年比一年贵|more expensive every year
+一双|a pair
+一双鞋|a pair of shoes
+鞋店|shoe store
+鞋厂|shoe factory
+算钱|work out the cost
+该你了|your turn
+如果…的话|if...
+…以内|within...
+…之内|within...
+三天之内|within three days
+拿去|take it away
+拿过去|take it over there
+小男生|little boy
+小女生|little girl
+不用找了|keep the change
+一米八二|1.82 meters
+别着急|don't worry, take it easy
+喝水|drink water
+分成三桌|split up into three tables
+一张桌子|a table
+一桌酒席|a banquet (for one table)
+每位|each person (polite)
+每一个人|every person
+五十元|fifty yuan
+多少元|how many yuan
+做衣服|make clothes
+做准备|get ready, prepare
+定桌子|book a table
+我自己|myself
+由她决定|it's up to her
+给她留一个条子|leave her a note
+北京菜|Beijing cuisine
+东北菜|Northeastern Chinese cuisine
+广东菜|Cantonese cuisine
+上海菜|Shanghai cuisine
+台湾菜|Taiwanese cuisine
+单人房|single room
+主客|guest of honor; host and guests
+吃惯|be used to eating
+吃得惯|can get used to the food
+吃不惯|can't get used to the food
+把书放在桌子上|put the book on the table
+张夫人|Mrs. Zhang
+说笑话|tell a joke
+放上|put on top
+除了…以外|except for..., apart from...
+除了…之外|except for..., apart from...
+让你久等了|sorry to have kept you waiting
+…而已|that's all, only
+不但…而且|not only..., but also...
+一条鱼|a fish
+替…接风|hold a welcome dinner for...
+接电话|answer the phone
+深水|deep water
+一块石头|a stone
+预备中学|preparatory high school
+最爱|favorite
+走一步|take a step
+活到九十九|live to be 99
+不要客气|don't be polite, help yourself
+吃到|get to eat
+味|smell, flavor
+以汽水代酒|have a soft drink in place of alcohol
+中文课|Chinese class
+第一课|Lesson One
+代课老师|substitute teacher
+川菜馆子|Sichuan restaurant
+门前清|finish one's drinks before leaving
+色香味|the look, smell and taste of food
+忙坏|be worn out from being busy
+把我忙坏了|kept me terribly busy
+国际学校|international school
+国际和平|international peace
+对…有兴趣|be interested in...
+对…感兴趣|be interested in...
+没人接|nobody is picking up (the phone)
+替…占一个位子|save a seat for...
+挂电话|hang up the phone; make a call
+记下来|write it down
+听清楚|hear clearly
+听不清楚|can't hear clearly
+一张床|a bed
+另外算|be charged separately
+另外一个|another one, the other one
+一根草|a blade of grass
+坏孩子|naughty child
+谈完话|finish talking
+既然…就…|since..., (then)...
+一根烟|a cigarette
+一包烟|a pack of cigarettes
+一条烟|a carton of cigarettes
+非吸烟区|non-smoking area
+一件事情|a matter, one thing
+看朋友|visit a friend
+来晚|arrive late
+一点小意思|just a small gift
+这个|um, well (filling a pause)
+直说|say it straight
+打听到|find out by asking
+请留步|no need to see me out
+月考|monthly exam
+试试|give it a try
+期中考试|midterm exam
+跑来|run over here
+跑去|run over there
+开飞机|fly a plane
+坐飞机|travel by plane
+坐船|travel by boat
+学期报告|term paper
+好好儿的|properly; perfectly fine
+来电话|call, phone in
+向前走|walk forward
+向东走|walk east
+向…告别|say goodbye to...
+左眼|left eye
+右眼|right eye
+看他一眼|take a look at him
+连…都…|even...
+连…也…|even...
+尽责任|do one's duty
+应尽的责任|a duty one ought to do
+教学有方|be good at teaching
+说实在的|to be honest
+一首歌|a song
+一张画|a painting
+写东西|write, do some writing
+中国研究|Chinese studies
+美国研究|American studies
+近东研究|Near Eastern studies
+对…有研究|know a lot about..., be an expert in...
+民国…年|year...of the Republic
+美国的原住民|Native Americans
+中华人民|the Chinese people
+没有用|useless, no use
+看电影|watch a movie
+看场电影|go to a movie
+说故事|tell a story
+讲故事|tell a story
+这类|this type
+那类|that type
+哪类|which type
+第八排|row eight
+第几排|which row
+三楼|third floor
+专家楼|residence for (foreign) experts
+把它放在这儿吧|put it here
+北京图书馆|Beijing Library
+电影明星|movie star
+听不太明白|can't quite understand
+中国功夫|Chinese kung fu
+假如…的话|if..., supposing...
+手球社|handball club
+国乐社|Chinese music club
+山地服务社|mountain service club
+记者团|press group
+中年人|middle-aged person
+世界上|in the world
+世界有名|world-famous
+价目表|price list
+看电视|watch TV
+电视记者|TV reporter
+足球社|soccer club
+二比一|two to one (score)
+法国对日本|France against Japan
+三平|three all (score)
+桌子底下|under the table
+修起来|when it comes to building or repairing it
+第一次世界大战|World War I
+第二次世界大战|World War II
+战争片|war movie
+可真够不容易的|really not easy at all
+算上|count in, include
+算得上|can be considered
+转成|turn into, switch to
+尽快赶到|get there as fast as possible
+皮鞋厂|leather shoe factory
+被打了|got hit
+被偷了|got stolen
+被她拿走了|was taken away by her
+台|platform, stage; (short for) Taiwan
+台山|Taishan (city in Guangdong)
+上海|Shanghai
+山东|Shandong (province)
+广东|Guangdong (province)
+广西|Guangxi (region)
+东京|Tokyo
+北京|Beijing
+台北|Taipei
+成都|Chengdu (capital of Sichuan)
+天津|Tianjin
+山西|Shanxi (province)
+四川|Sichuan (province)
+河南|Henan (province)
+河北|Hebei (province)
+湖南|Hunan (province)
+湖北|Hubei (province)
+海南|Hainan (province)
+香港|Hong Kong
+金山|Jinshan (district of Shanghai)
+台北市|Taipei City
+贵州|Guizhou (province)
+广州|Guangzhou
+太原|Taiyuan (capital of Shanxi)
+温州|Wenzhou (city in Zhejiang)
+贵阳|Guiyang (capital of Guizhou)
+大连|Dalian (city in Liaoning)
+海口|Haikou (capital of Hainan)
+金门|Kinmen, Quemoy (island near Fujian)
+王|king; Wang (a surname)
+林|forest; Lin (a surname)
+李|plum; Li (a surname)
+何|what, which; He (a surname)
+任@rén|Ren (a surname)
+华@huà|Hua (a surname; a mountain)
+华@huá|China; splendid
+司马|Sima (a surname)
+金|gold; metal; Jin (a surname)
+他|he; him
+你|you
+您|you (polite)
+老|old; (before a surname) friendly form of address
+了@le|(completed action; new situation)
+了@liǎo|to finish; (after 得 or 不) be able to
+不忙|not busy
+次|time (as in first time, next time)
+一次|once, one time
+几次|how many times; several times
+多少|how many; how much
+那|that
+这|this
+几号|what day of the month; which number
+来|to come
+方|square; direction, side
+下头|below, underneath
+所|place; that which
+为|for; because of
+老大|eldest child
+大哥|eldest brother
+大姐|eldest sister
+小弟|youngest brother, little brother
+小妹|youngest sister, little sister
+从|from
+以后|after; in the future
+以|by, with; in order to
+往|toward
+离|away from; to leave
+园|garden; park
+跟|with; and; to follow
+和@hé|and; with
+和@hàn|and, with (Taiwan pronunciation)
+方言|dialect
+入口|entrance
+上市|go on the market
+过来|to come over
+过去|to go over; in the past
+非|not, non-; must
+男孩儿|boy
+女孩儿|girl
+小孩儿|child
+香烟|cigarette
+尽快|as quickly as possible
+尽可能|as far as possible
+于|in, at, to
+调@diào|tone; tune; to transfer
+调@tiáo|to mix; to adjust
+生意|business, trade
+计算机|computer
+功夫|skill; kung fu
+工夫|time (to spare); effort
+太极|tai chi
+时代|era, times
+大@dài|(only in 大夫) doctor
+慢用|enjoy your meal
+体检|medical checkup
+样儿|look, appearance
+师大|teacher-training university (short form)
+北大|Peking University (short form)
+北外|Beijing Foreign Studies University (short form)
+四声|the four tones; fourth tone
+起来|to get up; (after a verb) start to
+点|point; o'clock; a little; to order (food)
+不敢当|you flatter me, I don't deserve it
+转来转去|to walk back and forth
+开关|switch
+开门|to open the door; to open for business
+关门|to close the door; to close for business
+呢|(for "and what about...?"; ongoing action)
+吧|(suggestion or guess)
+吗|(turns a statement into a yes-no question)
+个|(general measure word)
+位|(measure word for people, polite)
+第|(makes ordinals: 第一, first)
+门儿|door
+没事儿|it's nothing, never mind
+四人帮|the Gang of Four
+分之|(for fractions: 三分之一, one third)
+什么的|and so on
+传@zhuàn|biography
+人口|population
+正在|in the middle of (doing something)
+部|part, section; ministry; (measure word for films)
+费|fee, cost; to spend
+西安|Xi'an (capital of Shaanxi)
+南京|Nanjing
+么|(ending of 什么, 怎么 and 这么)
+大学|university, college
+家|home; family; expert in something (-ist, -er)
+得@de|(links a verb to how well or how much: 说得很好)
+地@de|(turns a word into "-ly": 慢慢地, slowly)
+着@zhe|(ongoing action or state)
+着@zháo|(after a verb) manage to
+了@liǎo|to finish; (after 得 or 不) be able to
+长白山|Changbai Mountains (northeast China)
+把|(puts the object before the verb); to hold; (measure word for things with handles)
+简体字|simplified character
+马英九|Ma Ying-jeou (former president in Taiwan)
+行@xíng|OK, all right; to walk, to go
+行@háng|row, line; line of business
+
+[book]
+我的|
+她的|
+上海路|Shanghai Road
+香|fragrant; be fragrant, smell good
+河南|Henan (province) (lit. south of the River)
+哪国人|a native of which country?
+哪位|which one? (polite)
+多大|how old?
+对不对|correct or not correct, right?
+零|zero
+多少钱|how much money?
+两块钱|two dollars
+十点半|half past ten, 10:30
+三点钟|three o'clock
+半个钟头|half an hour
+一半一半|half and half
+差一刻|a quarter to... (lit. lacking a quarter of an hour)
+上个星期|last week
+这个星期|this week
+么|(occurs as second syllable of several common words)
+上个月|last month
+十三号|13th day of the month (in speech)
+第一|first
+第二|second
+第三|third
+第一个|the first one
+第几次|the number what time?
+有没有|have or not have? is there or isn't there?
+五十万|five hundred thousand
+三百万|three million
+要@yào|want, need, cost, take; will, be going to; want to; need to, have to; request; if
+学生|student
+大学|university, college
+下个月|next month
+几年级|which grade?
+一年级|first grade
+还可以|still be O.K., not too bad
+因为|because
+我们家|our family
+城里头|in the city
+北京城|the city of Beijing
+就是说|that is to say
+还不到|have not yet reached (e.g., a certain age)
+什么时候|what time?
+之|(particle in written-style Chinese, often equivalent to spoken -de)
+上下班时间|the time when one goes to or gets off from work
+行不行|Is it O.K. or is it not O.K.?
+一件行李|a piece of luggage
+换工作|change jobs
+一条路|a road
+一分钟|one minute
+一分钱|one cent, one penny, one fen
+斤|catty (unit of weight, about 1 1/3 lbs.)
+北京站|Beijing Railway Station
+北京西站|Beijing West Railway Station
+一张票|a ticket
+一毛钱|ten cents, a dime
+中文中心|Chinese language center
+温州|important city in Zhejiang Province
+越南人|Vietnamese person
+热得要死|so hot one will die, be very hot
+上@shang|up, on
+太阳|sun
+没有这么|A is not as C as B
+这个|this, this one; (pause filler)
+来去|VERB all over
+从起|starting from..., beginning from...
+专家|specialist, expert
+外国专家|foreign expert
+比得多|A is/are much more...than B
+进入|enter, come in
+跟比起来|comparing A and B
+是但是|A is A alright, but...
+跟一样|A is the same as B; A and B are the same
+入口|entrance
+公用|public
+公用电话|public telephone
+转系|transfer to another department
+关系|relationship, relevance
+中美关系|U.S.-China relations
+没关系|it doesn't matter
+越越|the more A the more B
+学习|learn, study; study, studies
+别客气|don't be polite
+雨量|rainfall
+活到九十九|live to be 99
+以代|take A to substitute for B; substitute A for B
+虽然可是|although..., though...
+虽然但是|although..., though...
+一言为定|be agreed with one word
+请留言|Please leave a message.
+领事馆|consulate
+总领事馆|consulate general
+一边一边|on the one hand A on the other hand B; do B while doing A
+送给|give someone as a present
+交流|exchange, interact; exchange, interaction
+文化交流|cultural exchange
+还不是|if it isn't...
+有一点|be a little... (usually describes something negative or undesirable)
+成绩单|transcript
+代向问好|on behalf of A convey regards to B
+中华人民共和国|People's Republic of China
+听懂|understand by hearing
+看懂|understand by reading
+人民日报|People's Daily (name of a newspaper)
+新年快乐|Happy New Year!
+三四八室|Room 348
+调整|adjust
+读研究生|study as a graduate student
+读书|study
+查字|look up characters
+检查|inspect, examine; inspection
+查号台|information, directory assistance
+李|plum; Li, Lee (also Lee, Rhee, or Yi, the second-most-common Korean surname)
+班|class; shift; Ban
+早|be early; good morning
+最高|
+
+[clearer]
+还不是…|isn't it just...; it's only because...
+学起来|when it comes to learning it
+一言为定|it's a deal!
+第几次|which time (first, second...)?
+客房|guest room, hotel room
+看起来|it looks as if, seemingly
+起来|VERB + 起来: when it comes to VERBing, followed by how you feel about it; VERB + 起来: start to VERB and keep going
+从来|never (in negative sentences)
+斤|500 grams in mainland China, 600 grams in Taiwan

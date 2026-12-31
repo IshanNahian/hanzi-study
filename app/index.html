@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hanzi study</title>
+<meta name="claude:search" content="A Chinese character study app. Look up words by pinyin, English or character, import a whole lesson from pasted text, keep them in a list, draw them with stroke-order checking, and practice with spaced-repetition flashcards that show pinyin first or the character first. Yellow exercise-book look with red-ruled practice squares. Also known as a hanzi flashcard or vocabulary trainer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/lxgwwenkai-regular.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#study"><span lang="zh-Hans">汉字</span> Hanzi study</a>
+  <nav aria-label="Main">
+    <a href="#study">Study</a>
+    <a href="#characters">Characters</a>
+    <a href="#preferences">Preferences</a>
+  </nav>
+</header>
+<p id="problem" role="alert" hidden></p>
+<main id="main" tabindex="-1"><p class="loading">Loading your characters…</p></main>
+<div id="toast" role="status"></div>
+<script src="vendor/ts-fsrs-6.0.1.umd.js"></script>
+<script src="vendor/hanzi-writer-3.7.3.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

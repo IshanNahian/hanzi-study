@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!--
+Reads a textbook PDF with the app's own importer and saves what it finds, for build_textbooks.py.
+Start the local server (.claude/launch.json), open /tools/extract_textbook.html, pick a PDF, and save the file
+as basic.json or inter.json. The PDF stays on this computer. Keep the saved file out of the project: it holds the book's text.
+-->
+<meta charset="utf-8"><title>Read a textbook</title>
+<style>body { font: 16px/1.5 sans-serif; margin: 2rem; }</style>
+<h1>Read a textbook</h1>
+<p><input type="file" id="pdf" accept="application/pdf"></p>
+<p id="state" role="status"></p>
+<script type="module">
+import { openPdf } from "../app/js/pdf.js";
+import * as dict from "../app/js/dict.js";
+import { lessonFinder, settle } from "../app/js/book.js";
+const say = (text) => (document.getElementById("state").textContent = text);
+document.getElementById("pdf").onchange = async ({ target }) => {
+  try {
+    const [pdf] = await Promise.all([openPdf(target.files[0]), dict.loadAll()]);
+    const finder = lessonFinder();
+    const pages = [];
+    for (let i = 1; i <= pdf.count; i++) {
+      say(`Page ${i} of ${pdf.count}`);
+      pages.push(await pdf.page(i));
+      finder.add(pages.at(-1));
+    }
+    const lessons = finder.lessons();
+    for (const lesson of lessons) lesson.rows = settle(lesson.rows, dict);
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([JSON.stringify({ title: pdf.title, count: pdf.count, lessons, pages })], { type: "application/json" }));
+    link.download = "book.json";
+    link.click();
+    say(`${lessons.length} lessons, ${lessons.reduce((n, l) => n + l.rows.length, 0)} rows.`);
+  } catch (error) { say(`Couldn't read it: ${error.message}`); }
+};
+</script>

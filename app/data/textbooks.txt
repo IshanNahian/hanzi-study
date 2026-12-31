@@ -1,0 +1,2139 @@
+#	b	book-basic-mandarin	1eoyooa	Basic Mandarin Chinese
+#	i	book-intermediate-written	pdobcc	Intermediate Written Chinese
+一		yī	one; one, a	b:A-1,b:2-3
+二		èr	two	b:A-1,b:3-1
+三		sān	three	b:A-1,b:3-1
+四		sì	four	b:A-1,b:3-1
+五		wǔ	five	b:A-1,b:3-1
+王		wáng	king; Wang, Wong, Ong	b:A-1,b:1-1
+六		liù	six	b:A-2,b:3-1
+七		qī	seven	b:A-2,b:3-1
+八		bā	eight	b:A-2,b:3-1
+九		jiǔ	nine	b:A-2,b:3-1
+十		shí	ten	b:A-2,b:3-1
+林		lín	grove, small forest; Lin, Lam, Lum, Lim (also Lim, Im, or Rim, a common Korean surname)	b:A-2,b:1-4
+大		dà	big, large, great; be big; old (of people)	b:A-3,b:3-2,b:6-2
+山		shān	mountain; mountain, hill	b:A-3,b:5-3
+明		míng	bright	b:A-3
+北		běi	north	b:A-3,b:8-1
+京		jīng	capital	b:A-3
+北京		Běijīng	Beijing (lit. northern capital); Beijing; the city of Beijing	b:A-3,b:4-4,b:7-1
+台		tái	terrace; (abbreviation for Taiwan); (for computers, etc.)	b:A-3,b:5-4
+台北		Táiběi	Taipei (lit. northern part of Taiwan); Taipei; Taipei American School	b:A-3,b:4-4,b:6-3
+台山		Táishān	Taishan, Toisan (county in Guangdong province from which many Chinese emigrated to the U.S.; was upgraded to a county-level city in 1992)	b:A-3
+何		hé	who, what, how; He, Ho	b:A-4,b:1-3
+李		lǐ	plum; Li, Lee (also Lee, Rhee, or Yi, the second-most-common Korean surname)	b:A-4,b:1-4
+文		wén	writing, literature; Wen	b:A-4
+生		shēng	be born, give birth to	b:A-4
+中		zhōng	middle, among	b:A-4
+台中	臺中	Táizhōng	Taichung (city in central Taiwan)	b:A-4
+小		xiǎo	small, little, young; be small, little, young	b:A-4,b:1-3
+上		shàng	above; last; on, on top; go to, attend; get on (a vehicle, etc.)	b:B-1,b:3-2,b:5-4,b:6-1,b:9-3
+海		hǎi	ocean, sea	b:B-1,i:16-2
+上海		Shànghǎi	Shanghai; person from Shanghai; Shanghai Road	b:B-1,b:4-4
+广	廣	guǎng	broad	b:B-1
+州		zhōu	state, district	b:B-1
+东	東	dōng	east	b:B-1,b:4-2
+山东	山東	Shāndōng	Shandong (province) (lit. east of the [Tàiháng] Mountains)	b:B-1
+人		rén	person	b:B-1,b:2-1
+广东	廣東	Guǎngdōng	Guangdong (province)	b:B-1
+台东	台東	Táidōng	Taitung	b:B-1
+东京	東京	Dōngjīng	Tokyo	b:B-1
+北京人		Běijīng rén	person from Beijing	b:B-1
+广东人	廣東人	Guǎngdōng rén	person from Guangdong	b:B-1
+上海人		Shànghǎi rén	person from Shanghai	b:B-1
+成		chéng	become; into; become, turn into	b:B-2,b:10-1,i:22-4
+都		dū	large city, capital; Du	b:B-2
+成都		Chéngdū	Chengdu (capital of Sichuan Province)	b:B-2
+京都		Jīngdū	Kyoto (major city in Japan)	b:B-2
+天		tiān	sky, heaven; day	b:B-2,b:4-1,b:10-1
+津		jīn	ford; (abbreviation for Tianjin)	b:B-2
+天津		Tiānjīn	Tianjin (major port in north China); Tianjin	b:B-2,b:3-4
+西		xī	west	b:B-2,b:8-1
+山西		Shānxī	Shanxi (province) (lit. west of the [Tàiháng] Mountains); Shanxi Province	b:B-2
+路		lù	road; Lu (also Ro or Rho, a common Korean surname); (for bus routes or lines)	b:B-2,b:4-2,b:9-2
+广西	廣西	Guǎngxī	Guangxi (province)	b:B-2
+上海路		Shànghǎi Lù	Shanghai Road	b:B-2
+安		ān	peace; An (also An or Ahn, a common Korean surname)	b:B-3
+西安		Xī'ān	Xian (capital of Shaanxi Province); Xian	b:B-3,b:4-4
+川		chuān	river	b:B-3
+四川		Sìchuān	Sichuan (province); Sichuan Province	b:B-3
+香		xiāng	fragrant; be fragrant, smell good	b:B-3,b:5-3
+港		gǎng	harbor	b:B-3
+南		nán	south; Nan (also Nam, a common Korean surname)	b:B-3,b:8-1
+南京		Nánjīng	Nanjing (capital of Jiangsu Province; formerly spelled Nanking); Nanjing	b:B-3,b:4-4
+台南		Táinán	Tainan (city in southern Taiwan)	b:B-3
+海南		Hǎinán	Hainan (province)	b:B-3
+街		jiē	street	b:B-3,i:18-2
+大街		dàjiē	main street, avenue	b:B-3
+香港		Xiānggǎng	Hong Kong; Chinese University of Hong Kong	b:B-3,b:2-3,b:5-2
+香山		Xiāng Shān	Fragrant Hills	b:B-3
+河		hé	river	b:B-4,i:16-2
+河南		Hé'nán	Henan (province) (lit. south of the River)	b:B-4
+河北		Héběi	Hebei (province) (lit. north of the River); Hebei Province	b:B-4
+湖		hú	lake	b:B-4,i:16-2
+湖南		Hú'nán	Hunan (province) (lit. south of the [Dòngtíng] Lake); Hunan Province	b:B-4
+湖北		Húběi	Hubei (province) (lit. north of the [Dòngtíng] Lake); Hubei Province	b:B-4
+五大湖		Wǔ Dà Hú	Great Lakes (lit. five great lakes)	b:B-4
+湾	灣	wān	bay	b:B-4
+台湾	台灣	Táiwān	Taiwan	b:B-4,b:2-1
+金		jīn	gold, metal; Jin, Chin (also Kim, the most common Korean surname); Jin (or Kim, in Korean)	b:B-4,b:6-2
+金山		Jīnshān	large district in Shanghai; town in northern Taiwan famous for its hot springs	b:B-4
+市		shì	market, city; city, municipality	b:B-4,i:12-2
+台北市		Táiběi Shì	Taipei City	b:B-4
+省		shěng	province	b:B-4
+北京市		Běijīng Shì	Beijing City	b:B-4
+广州市	廣州市	Guǎngzhōu Shì	Guangzhou City	b:B-4
+河南省		Hénán Shěng	Henan Province	b:B-4
+河北省		Héběi Shěng	Hebei Province	b:B-4
+湖南省		Húnán Shěng	Hunan Province	b:B-4
+湖北省		Húběi Shěng	Hubei Province	b:B-4
+山西省		Shānxī Shěng	Shanxi Province	b:B-4
+四川省		Sìchuān Shěng	Sichuan Province	b:B-4
+你		nǐ	you	b:1-1
+好		hǎo	good; all right, O.K.; very; so that something is good	b:1-1,b:2-2,i:11-2,i:12-1
+你好		nǐ hǎo	how are you?, hi	b:1-1
+我		wǒ	I; I, me	b:1-1
+也		yě	also; also, too	b:1-1
+去		qù	go; go, go to	b:1-1,b:8-3
+呢		ne	and what about; and what about, and how about; (indicates a pause); (indicates continuous aspect)	b:1-1,b:7-1,b:9-4
+他		tā	he; he, him	b:1-2
+她		tā	she; she, her	b:1-2
+们	們	men	(plural marker for pronouns); (plural suffix)	b:1-2,i:20-2
+他们	他們	tāmen	they, them (males only, or males and females together)	b:1-2
+她们	她們	tāmen	they, them (females only)	b:1-2
+很		hěn	very	b:1-2
+忙		máng	busy; be busy; be busy with (something)	b:1-2,i:18-1
+吗	嗎	ma	(particle that indicates questions)	b:1-2
+老		lǎo	old; Lao, Lau; be old; (indicates one's rank among one's siblings); be tough (of food); very	b:1-3,b:6-4,i:16-1,i:16-4
+老王		Lǎo Wáng	Old Wang	b:1-3
+高		gāo	tall, high; be tall, high; Gao, Kao (also Go, Ko, or Koh, a common Korean surname)	b:1-3
+老高		Lǎo Gāo	Old Gao	b:1-3
+不		bù	not	b:1-3
+不忙		bù máng	not busy	b:1-3
+不高		bù gāo	not tall	b:1-3
+太		tài	excessively; excessively, too	b:1-3
+太忙		tài máng	too busy	b:1-3
+不太高		bú tài gāo	not too tall	b:1-3
+难	難	nán	difficult	b:1-3
+谢	謝	xiè	thank; Xie, Hsieh	b:1-3,b:1-4
+谢谢	謝謝	xièxie	thank you; thank	b:1-3,b:1-4
+小何		Xiǎo Hé	Little He	b:1-3
+中文		Zhōngwén	Chinese language; Chinese class; Chinese language center	b:1-3,b:8-3,b:9-4
+请	請	qǐng	invite; please	b:1-4
+坐		zuò	sit; travel by, take; sit in/on; by (car, boat, train, airplane, etc.)	b:1-4,b:3-4,i:11-1
+先		xiān	first; first, before someone else; first...then...	b:1-4,b:9-2
+先生		xiānsheng	Mr. (as a title; lit. first born); husband	b:1-4,b:2-3,b:2-4
+走		zǒu	leave, depart; go, walk	b:1-4,b:8-1
+了		le	(indicates changed status or situation); (indicates completed action); (indicates action continuing up to present)	b:1-4,b:2-4,i:11-1
+我走了		Wǒ zǒule	I'll be leaving now.	b:1-4
+姐		jiě	older sister	b:1-4
+小姐		xiáojie	Miss, Ms. (as a title)	b:1-4,b:2-4
+我们	我們	wǒmen	we, us	b:1-4
+你们	你們	nǐmen	you (plural)	b:1-4
+太太		tàitai	Mrs. (as a title); wife	b:1-4,b:2-3,b:2-4
+请坐	請坐	qǐng zuò	please sit down	b:1-4
+哪		nǎ	which; which?	b:2-1
+国	國	guó	country	b:2-1
+中国	中國	Zhōngguo	China	b:2-1
+问	問	wèn	ask	b:2-1
+请问	請問	qǐng wèn	excuse me, may I ask	b:2-1
+是		shì	be; be, is, are, was, were, would be	b:2-1
+不是		bú shi	is not, are not	b:2-1
+是不是		shì bu shi	is it or is it not	b:2-1
+美		měi	beautiful; be beautiful	b:2-1,b:10-4
+美国人	美國人	Měiguo rén	American, native of America	b:2-1
+叫		jiào	call, be called; be called or named; call someone a name; call (someone)	b:2-1,b:2-2,b:9-3
+不都		bù dōu	not all	b:2-1
+都不		dōu bù	all not, none	b:2-1
+中国人	中國人	Zhōngguó rén	Chinese, native of China	b:2-1
+哪国	哪國	něiguó	which country	b:2-1
+哪国人	哪國人	něiguó rén	a native of which country?	b:2-1
+美国	美國	Měiguó	America	b:2-1
+都		dōu	all, both	b:2-1
+的		de	(indicates possession); (indicates that what precedes describes what follows)	b:2-2,b:2-4
+同		tóng	same; with	b:2-2,i:14-4
+屋		wū	room	b:2-2
+同屋		tóngwū	roommate	b:2-2
+别	別	bié	don't	b:2-2
+名		míng	name	b:2-2
+字		zì	Chinese character; character, word	b:2-2,b:7-2
+名字		míngzi	name	b:2-2
+我的		wǒde	my, mine	b:2-2
+她的		tāde	her, hers	b:2-2
+贵	貴	guì	precious, expensive, honorable; Gui; be expensive	b:2-3,b:3-3
+贵州	貴州	Guìzhōu	Guizhou (province)	b:2-3
+姓		xìng	surname, be surnamed	b:2-3
+贵姓	貴姓	guìxìng	what's your honorable surname?	b:2-3
+个	個	ge	(general measure)	b:2-3
+您		nín	you (polite)	b:2-3
+吧		ba	(indicates supposition); (indicates suggestions)	b:2-3,b:3-3
+兴	興	xìng	interest, excitement	b:2-3
+高兴	高興	gāoxìng	be happy	b:2-3
+片		piàn	flat and thin piece of something	b:2-4
+名片		míngpiàn	name card	b:2-4
+没	沒	méi	(indicates past negative of action verbs); not to have	b:2-4,b:9-3
+带	帶	dài	take, bring; belt, band, ribbon; take along, take, bring	b:2-4
+公		gōng	public, official	b:2-4
+司		sī	bureau, department; Si	b:2-4
+公司		gōngsī	company, firm	b:2-4
+这	這	zhè	this; right away	b:2-4,i:18-1
+中美		Zhōng-Měi	Sino-American	b:2-4
+这个	這個	zhèige	this, this one; (pause filler)	b:2-4,i:18-3
+几	幾	jǐ	how many; how many?; a few, several	b:3-1,b:7-2
+几个	幾個	jǐge	how many? (people or things)	b:3-1
+位		wèi	(polite measure for people)	b:3-1
+几位	幾位	jǐwèi	how many? (people; polite)	b:3-1
+三位		sānwèi	three (persons; polite)	b:3-1
+两	兩	liǎng	two; ounce	b:3-1,i:14-2
+两个	兩個	liǎngge	two (people or things)	b:3-1
+两位	兩位	liǎngwèi	two (persons; polite)	b:3-1
+男		nán	male, man	b:3-1
+男的		nánde	man, male	b:3-1
+男生		nánshēng	male student	b:3-1
+女		nǚ	female, woman	b:3-1
+女的		nǚde	woman, female	b:3-1
+女生		nǚshēng	female student	b:3-1
+师	師	shī	teacher	b:3-1
+老师	老師	lǎoshī	teacher	b:3-1
+男老师	男老師	nánlǎoshī	male teacher	b:3-1
+女老师	女老師	nǚlǎoshī	female teacher	b:3-1
+哪位		něiwèi	which one? (polite)	b:3-1
+多		duō	much, many, more; how; be many, much, more	b:3-2,b:4-4
+年		nián	year; Nian	b:3-2,b:4-2
+纪	紀	jì	to record	b:3-2
+年纪	年紀	niánji	age	b:3-2
+今		jīn	now	b:3-2
+今年		jīnnián	this year	b:3-2
+岁	歲	suì	year of age	b:3-2
+几岁	幾歲	jǐsuì	how many years old? (of a child)	b:3-2
+八岁	八歲	bāsuì	eight years old	b:3-2
+对	對	duì	correct; be correct; to, toward; oppose, pair off against; versus	b:3-2,i:14-4,i:21-3
+姐姐		jiějie	older sister	b:3-2
+多大		duō dà	how old?	b:3-2
+对不对	對不對	duì bu dui	correct or not correct, right?	b:3-2
+那		nà	that; in that case, so	b:3-3
+那个	那個	nèige	that one, that	b:3-3
+那位		nèiwèi	that (person; polite)	b:3-3
+少		shǎo	few; be few, less	b:3-3,b:4-4
+多少		duōshǎo	how much, how many	b:3-3
+钱	錢	qián	money; Qian (also Jeon, Cheon, or Chon, a common Korean surname)	b:3-3
+块	塊	kuài	piece, lump, dollar; dollar (monetary unit)	b:3-3
+百		bǎi	hundred	b:3-3
+一百		yìbǎi	one hundred	b:3-3
+千		qiān	thousand	b:3-3
+一千		yìqiān	one thousand	b:3-3
+零		líng	zero	b:3-3
+多少钱	多少錢	duōshǎo qián	how much money?	b:3-3
+两块钱	兩塊錢	liǎngkuài qián	two dollars	b:3-3
+点	點	diǎn	point, dot, o'clock; count, check; order; (pattern for decimals)	b:3-4,i:12-4,i:14-1,i:20-2
+几点	幾點	jǐdiǎn	what time?	b:3-4
+五点	五點	wǔdiǎn	five o'clock	b:3-4
+刻		kè	short period of time, quarter of an hour	b:3-4
+一刻		yíkè	a quarter of an hour	b:3-4
+三刻		sānkè	three quarters of an hour	b:3-4
+半		bàn	half	b:3-4
+一半		yíbàn	one-half	b:3-4
+差		chà	lack; be lacking, deficient	b:3-4,b:7-4
+差一刻		chà yíkè	a quarter to... (lit. lacking a quarter of an hour)	b:3-4
+钟	鐘	zhōng	bell; clock	b:3-4
+头	頭	tóu	head; (common noun suffix)	b:3-4,i:22-1
+钟头	鐘頭	zhōngtóu	hour	b:3-4
+一点	一點	yīdiǎn	a little, some	b:3-4
+差不多		chàbuduō	not lack much, be good enough; be about the same	b:3-4,b:10-4,i:13-1
+十点半	十點半	shídiǎn bàn	half past ten, 10:30	b:3-4
+三点钟	三點鐘	sāndiǎn zhōng	three o'clock	b:3-4
+半个钟头	半個鐘頭	bàn'ge zhōngtóu	half an hour	b:3-4
+一半一半		yíbàn yíbàn	half and half	b:3-4
+谁	誰	shéi	who; who, whom	b:4-1
+开	開	kāi	open; depart (of a train, bus, ship); drive, operate a vehicle; turn on (a machine, a light, etc.)	b:4-1,b:8-1,i:21-3
+门	門	mén	door, gate; Men (also Mun or Moon, a common Korean surname); (measure for courses at school)	b:4-1,i:19-2
+开门	開門	kāimén	open a door, open	b:4-1
+金门	金門	Jīnmén	Quemoy (island off the coast of Fujian Province in southeastern China that is administered by Taiwan)	b:4-1
+关	關	guān	close; Guan	b:4-1
+关门	關門	guānmén	close a door, close	b:4-1
+星		xīng	star	b:4-1
+期		qī	period of time	b:4-1
+星期一		xīngqīyī	Monday	b:4-1
+星期二		xīngqī'èr	Tuesday	b:4-1
+星期三		xīngqīsān	Wednesday	b:4-1
+星期四		xīngqīsì	Thursday	b:4-1
+星期五		xīngqīwǔ	Friday	b:4-1
+星期六		xīngqīliù	Saturday	b:4-1
+星期天		xīngqītiān	Sunday	b:4-1
+星期		xīngqī	week	b:4-1
+星期几	星期幾	xīngqījǐ	which day of the week	b:4-1
+上个星期	上個星期	shàngge xīngqī	last week	b:4-1
+这个星期	這個星期	zhèige xīngqī	this week	b:4-1
+什		shén	(first syllable of the word for what)	b:4-2
+么	麼	me	(occurs as second syllable of several common words)	b:4-2
+就		jiù	then; precisely, exactly; only	b:4-2,b:7-4
+就是		jiù shi	be precisely, be exactly, be none other than; it's only that; just..., simply...	b:4-2,b:7-4,i:18-4
+月		yuè	moon; month	b:4-2,i:20-3
+一月		yīyuè	January	b:4-2
+二月		èryuè	February	b:4-2
+三月		sānyuè	March	b:4-2
+四月		sìyuè	April	b:4-2
+五月		wǔyuè	May	b:4-2
+六月		liùyuè	June	b:4-2
+七月		qīyuè	July	b:4-2
+八月		bāyuè	August	b:4-2
+九月		jiǔyuè	September	b:4-2
+十月		shíyuè	October	b:4-2
+十一月		shíyīyuè	November	b:4-2
+十二月		shí'èryuè	December	b:4-2
+号	號	hào	number; day of the month; day of the month (in speech)	b:4-2
+几号	幾號	jǐhào	which day of the month?	b:4-2
+日		rì	sun; day, day of the month; Japan; day of the month (in writing)	b:4-2
+十三日		shísānrì	13th day of the month (in writing)	b:4-2
+星期日		xīngqīrì	Sunday	b:4-2
+生日		shēngrì	birthday	b:4-2
+日文		Rìwén	Japanese (especially written Japanese)	b:4-2
+今天		jīntiān	today	b:4-2
+明天		míngtiān	tomorrow	b:4-2
+明年		míngnián	next year	b:4-2
+去年		qùnián	last year	b:4-2
+什么	什麼	shénme	what	b:4-2
+是…的		shì…de	(indicates time or place of known past actions)	b:4-2
+这么	這麼	zhème	like this, in this way, so	b:4-2
+那么	那麼	nàme	like that, so (pronounced nèmme)	b:4-2,b:7-3
+几月	幾月	jǐyuè	which month	b:4-2
+上个月	上個月	shàngge yuè	last month	b:4-2
+十三号	十三號	shísānhào	13th day of the month (in speech)	b:4-2
+第		dì	(forms ordinal numbers)	b:4-3
+第一位		dìyíwèi	the first one (of people; polite)	b:4-3
+次		cì	time	b:4-3
+几次	幾次	jǐcì	how many times?	b:4-3
+一次		yícì	one time	b:4-3
+第一次		dìyícì	the first time	b:4-3
+上次		shàngcì	last time	b:4-3
+过	過	guo	pass; (indicates past experience); (indicates experience); (expresses completed action)	b:4-3,i:16-1
+来过	來過	láiguo	have come to some place before	b:4-3
+去过	去過	qùguo	have gone to some place before	b:4-3
+要		yào	want, need, cost, take; will, be going to; want to; need to, have to; request; if	b:4-3,b:5-4,b:8-3,b:10-2
+不要		búyào	don't	b:4-3
+第一		dìyī	first	b:4-3
+第二		dì'èr	second	b:4-3
+第三		dìsān	third	b:4-3
+第一个	第一個	dìyíge	the first one	b:4-3
+第几次	第幾次	dìjǐcì	the number what time?; which time (first, second...)?	b:4-3
+来	來	lái	come; bring (e.g., a dish to the table); (indicates one is about to do something); (verb substitute)	b:4-3,i:12-4,i:15-1,i:15-2
+住		zhù	live (in), stay (in); firm	b:4-3,i:18-1
+有		yǒu	have; there is, there are	b:4-4
+没有	沒有	méiyou	not have; there is not, there are not; (indicates past negative of action verbs)	b:4-4,b:6-3
+口		kǒu	mouth; (for people)	b:4-4,b:7-1
+人口		rénkǒu	population (lit. human mouths)	b:4-4
+海口		Hǎikǒu	Haikou (capital of Hainan Province)	b:4-4
+像		xiàng	resemble; resemble, be like	b:4-4,i:13-2
+好像		hǎoxiàng	apparently, it seems to me	b:4-4
+万	萬	wàn	ten thousand; Wan	b:4-4
+一万	一萬	yíwàn	ten thousand	b:4-4
+两万	兩萬	liǎngwàn	twenty thousand	b:4-4
+十万	十萬	shíwàn	hundred thousand	b:4-4
+百万	百萬	bǎiwàn	million	b:4-4
+千万	千萬	qiānwàn	ten million	b:4-4
+比		bǐ	compare; ...to... (in contrasting scores)	b:4-4,b:10-4,i:21-3
+较	較	jiào	compare	b:4-4
+广州	廣州	Guǎngzhōu	Guangzhou, Canton	b:4-4
+比较	比較	bǐjiào	comparatively, relatively	b:4-4
+有没有	有沒有	yǒu méiyou	have or not have? is there or isn't there?	b:4-4
+五十万	五十萬	wǔshíwàn	five hundred thousand	b:4-4
+三百万	三百萬	sānbǎiwàn	three million	b:4-4
+可		kě	may, can; but; indeed, certainly	b:5-1,b:5-3
+可是		kěshi	but	b:5-1
+以		yǐ	take; use; with	b:5-1,i:16-4
+可以		kéyi	may, can; be O.K.	b:5-1
+知		zhī	know	b:5-1
+道		dào	road, way; Taoism; (measure for courses of food)	b:5-1,i:14-4
+知道		zhīdao	know	b:5-1
+不知道		bù zhīdào	not know (here notice Tone Four on dào); I wonder whether...	b:5-1,i:13-3
+在		zài	be located in, at, on; be present; at, in, on; (indicates progressive aspect)	b:5-1,b:5-3,b:10-3
+找		zhǎo	look for; give in change	b:5-1,b:8-4
+要是		yàoshi	if	b:5-1
+不过	不過	búguò	however	b:5-1
+吃		chī	eat	b:5-2
+饭	飯	fàn	cooked rice, food	b:5-2
+吃饭	吃飯	chīfàn	eat food, eat	b:5-2
+中饭	中飯	zhōngfàn	lunch	b:5-2
+学	學	xué	learn, study	b:5-2
+同学	同學	tóngxué	classmate	b:5-2
+学生	學生	xuésheng	student	b:5-2
+大学	大學	dàxué	university, college	b:5-2
+工		gōng	work	b:5-2
+工人		gōngrén	worker, laborer	b:5-2
+子		zǐ	(common noun suffix)	b:5-2
+位子		wèizi	seat, place	b:5-2
+儿	兒	ér	(common suffix)	b:5-2
+这儿	這兒	zhèr	here	b:5-2
+那儿	那兒	nàr	there	b:5-2
+哪儿	哪兒	nǎr	where?	b:5-2
+门儿	門兒	ménr	door, gate	b:5-2
+北大		Běidà	Peking University	b:5-2
+中国饭	中國飯	Zhōngguó fàn	Chinese food	b:5-2
+男学生	男學生	nánxuésheng	male student	b:5-2
+女学生	女學生	nǚxuésheng	female student	b:5-2
+大学生	大學生	dàxuéshēng	college student	b:5-2
+香港中文大学	香港中文大學	Xiānggǎng Zhōngwén Dàxué	Chinese University of Hong Kong	b:5-2
+一点儿	一點兒	yìdiǎnr	a little, some	b:5-2
+同屋儿	同屋兒	tóngwūr	roommate	b:5-2
+一半儿	一半兒	yíbànr	half	b:5-2
+地		dì	the ground; place	b:5-3
+方		fāng	square, open space; Fang (also Bang, Bhang, or Pang, a common Korean surname)	b:5-3
+地方		dìfang	place	b:5-3
+边	邊	biān	side; Bian (also Byeon, Pyon, or Byon, a common Korean surname)	b:5-3
+那边	那邊	nèibian	that side, there	b:5-3
+哪边	哪邊	něibiān	what side?, where?	b:5-3
+东边	東邊	dōngbiān	in the east	b:5-3
+南边	南邊	nánbiān	in the south	b:5-3
+西边	西邊	xībiān	in the west	b:5-3
+北边	北邊	běibiān	in the north	b:5-3
+事		shì	matter, thing (abstract)	b:5-3
+一点事	一點事	yìdiǎn shì	a little something to do	b:5-3
+没事儿	沒事兒	méi shìr	it's nothing, never mind	b:5-3
+同事		tóngshì	colleague	b:5-3
+回		huí	go back to; time	b:5-3
+回国	回國	huíguó	return to one's native country	b:5-3
+这回	這回	zhèihuí	this time	b:5-3
+那回		nèihuí	that time	b:5-3
+第一回		dìyīhuí	the first time	b:5-3
+店		diàn	shop, store	b:5-3,i:11-3
+饭店	飯店	fàndiàn	hotel	b:5-3
+到		dào	to; arrive, reach; (indicates action of verb is attained)	b:5-3,b:7-3,b:9-4
+这边	這邊	zhèibian	this side, here	b:5-3
+一		yāo	one (on the telephone)	b:5-3
+外		wài	outside	b:5-4
+外边	外邊	wàibian	outside	b:5-4
+外头	外頭	wàitou	outside	b:5-4
+左		zuǒ	left; Zuo	b:5-4
+左边	左邊	zuǒbian	left side, left	b:5-4
+右		yòu	right	b:5-4
+下		xià	go down; below, bottom; next; on the bottom, under, below; drizzle; down; play (chess or checkers)	b:5-4,b:10-3,i:14-4,i:20-1
+下边	下邊	xiàbian	on the bottom, under, below	b:5-4
+下头	下頭	xiàtou	on the bottom, under, below	b:5-4
+下次		xiàcì	next time	b:5-4
+面		miàn	side, surface; face; flour; pasta, noodles	b:5-4,i:15-3
+里面	裏面	lǐmiàn	in, inside	b:5-4
+外面		wàimian	outside	b:5-4
+下面		xiàmian	on the bottom, under, below	b:5-4
+东西	東西	dōngxi	thing	b:5-4
+开关	開關	kāiguān	on-off switch	b:5-4
+上头	上頭	shàngtou	on top, on	b:5-4
+上边	上邊	shàngbian	on top, on	b:5-4
+五八六		wǔ-bā-liù	Pentium® (brand of computer)	b:5-4
+里	裡	lǐ	in, inside	b:5-4
+里边	裡邊	lǐbian	in, inside	b:5-4
+里头	裡頭	lǐtou	in, inside	b:5-4
+哪里	哪裏	nǎli	not at all; where	b:5-4,b:6-2
+右边	右邊	yòubian	right side, right	b:5-4
+上面		shàngmian	on top, on, above	b:5-4
+下个月	下個月	xiàge yuè	next month	b:5-4
+一下儿	一下兒	yíxiàr	(softens the verb)	b:5-4
+喜		xǐ	like, happy, joy	b:6-1
+欢	歡	huān	happy	b:6-1
+喜欢	喜歡	xǐhuan	like	b:6-1
+朋		péng	friend	b:6-1
+友		yǒu	friend	b:6-1
+朋友		péngyou	friend	b:6-1
+真		zhēn	real, really	b:6-1
+级	級	jí	rank, grade	b:6-1
+年级	年級	niánjí	grade (in school)	b:6-1
+好吃		hǎochī	be good to eat	b:6-1
+小学	小學	xiǎoxué	elementary school	b:6-1
+上小学	上小學	shàng xiǎoxué	attend elementary school	b:6-1
+中学	中學	zhōngxué	middle school	b:6-1
+高中		gāozhōng	senior high school	b:6-1
+高一		gāoyī	sophomore year of high school	b:6-1
+高二		gāo'èr	junior year of high school	b:6-1
+高三		gāosān	senior year of high school	b:6-1
+大一		dàyī	first year in college	b:6-1
+大二		dà'èr	sophomore year in college	b:6-1
+大三		dàsān	junior year in college	b:6-1
+大四		dàsì	senior year in college	b:6-1
+男朋友		nánpéngyou	boyfriend	b:6-1
+女朋友		nǚpéngyou	girlfriend	b:6-1
+几年级	幾年級	jǐniánjí	which grade?	b:6-1
+一年级	一年級	yīniánjí	first grade	b:6-1
+长	長	cháng	long; be long; Great Wall	b:6-2,b:7-1
+长	長	zhǎng	grow	b:6-2
+长大	長大	zhǎngdà	grow up	b:6-2
+看		kàn	look, see; read; consider, think; visit, call on	b:6-2,b:9-4,i:11-4,i:18-3
+好看		hǎokàn	be good-looking	b:6-2
+看看		kànkan	take a look	b:6-2
+吃吃看		chīchi kàn	try and eat, try eating	b:6-2
+起		qǐ	rise, begin	b:6-2
+起来	起來	qilai	in the VERBing; (general resultative ending); get up; VERB + 起来: when it comes to VERBing, followed by how you feel about it; VERB + 起来: start to VERB and keep going	b:6-2,i:12-4,i:21-2
+轻	輕	qīng	light (not heavy); be light (not heavy)	b:6-2,b:8-4
+年轻	年輕	niánqīng	be young	b:6-2
+出		chū	out, go out	b:6-2
+出生		chūshēng	be born	b:6-2
+还	還	hái	still; in addition	b:6-2,b:7-1
+还是	還是	hái shi	still is; it would be better if...; or	b:6-2,i:12-1
+对不起	對不起	duìbuqǐ	excuse me	b:6-2
+看起来	看起來	kànqilai	in the looking; it looks as if, seemingly	b:6-2
+学起来	學起來	xuéqilai	in the learning; when it comes to learning it	b:6-2
+还是…好了	還是…好了	háishi…hǎole	it would be better if	b:6-2
+这里	這裡	zhèli	here	b:6-2
+那里	那裏	nàli	there	b:6-2
+儿子	兒子	érzi	son	b:6-2
+女儿	女兒	nǚ'ér	daughter	b:6-2
+还可以	還可以	hái kěyǐ	still be O.K., not too bad	b:6-2
+因		yīn	because	b:6-3
+为	為	wèi	for, because of	b:6-3,i:16-3
+因为	因為	yīnwei	because	b:6-3
+所		suǒ	that which	b:6-3
+所以		suóyi	therefore, so	b:6-3
+作		zuò	do, make	b:6-3
+工作		gōngzuò	work	b:6-3
+校		xiào	school	b:6-3
+学校	學校	xuéxiào	school	b:6-3
+校长	校長	xiàozhǎng	school principal	b:6-3
+能		néng	be able to, can	b:6-3
+东南	東南	dōngnán	southeast	b:6-3
+东北	東北	dōngběi	northeast; the Northeast, Manchuria	b:6-3,i:14-4
+西南		xī'nán	southwest	b:6-3
+西北		xīběi	northwest	b:6-3
+上学	上學	shàngxué	attend school	b:6-3
+为什么	為什麼	wèishénme	why	b:6-3
+因为…所以…	因為…所以…	yīnwèi…suǒyǐ…	because	b:6-3
+台北美国学校	台北美國學校	Táiběi Měiguó Xuéxiào	Taipei American School	b:6-3
+哥		gē	older brother	b:6-4
+哥哥		gēge	older brother	b:6-4
+大哥		dàgē	oldest brother	b:6-4
+弟		dì	younger brother	b:6-4
+弟弟		dìdi	younger brother	b:6-4
+大弟弟		dà dìdi	older younger brother	b:6-4
+小弟		xiǎodì	little brother	b:6-4
+妹		mèi	younger sister	b:6-4
+妹妹		mèimei	younger sister	b:6-4
+大妹		dàmèi	older younger sister	b:6-4
+小妹		xiǎomèi	little sister	b:6-4
+姐妹		jiěmèi	older and younger sisters	b:6-4
+忘		wàng	forget	b:6-4
+家		jiā	family, home; (for companies, hotels, etc.); (for companies, factories, hotels, stores); (noun suffix indicating professions)	b:6-4,i:20-3
+回家		huíjiā	return to one's home	b:6-4
+给	給	gěi	give; for	b:6-4
+大姐		dàjiě	oldest sister	b:6-4
+老大		lǎodà	oldest (among siblings)	b:6-4
+我们家	我們家	wǒmen jiā	our family	b:6-4
+表		biǎo	(indicates cousins of a different surname); watch (for telling time)	b:7-1,i:13-4
+表哥		biǎogē	older male cousin of different surname	b:7-1
+表姐		biǎojiě	older female cousin of different surname	b:7-1
+表弟		biǎodì	younger male cousin of different surname	b:7-1
+表妹		biǎomèi	younger female cousin of different surname	b:7-1
+县	縣	xiàn	county	b:7-1
+城		chéng	city	b:7-1
+原		yuán	original	b:7-1
+原来	原來	yuánlái	originally, formerly; actually	b:7-1,i:21-2
+太原		Tàiyuán	Taiyuan (capital of Shanxi Province)	b:7-1
+厂	廠	chǎng	factory	b:7-1
+现	現	xiàn	appear; current, present	b:7-1
+现在	現在	xiànzài	now	b:7-1
+城里	城裡	chéngli	in the city	b:7-1
+城里头	城裡頭	chéng lǐtou	in the city	b:7-1
+北京城		Běijīng chéng	the city of Beijing	b:7-1
+长城	長城	Chángchéng	Great Wall	b:7-1
+长城饭店	長城飯店	Chángchéng Fàndiàn	Great Wall Hotel	b:7-1
+工厂	工廠	gōngchǎng	factory	b:7-1
+会	會	huì	know how to, can; be likely to, will; gathering, meeting	b:7-2,b:8-3,i:17-1
+说	說	shuō	say, speak	b:7-2
+话	話	huà	word, language	b:7-2
+说话	說話	shuōhuà	speak words, speak	b:7-2
+写	寫	xiě	write	b:7-2
+写字	寫字	xiězì	write characters, write	b:7-2
+全		quán	completely	b:7-2
+得		děi	must	b:7-2
+得		de	(verb suffix that indicates manner); (indicates extent)	b:7-2,i:15-4
+几百个	幾百個	jǐbǎige	several hundred	b:7-2
+中国字	中國字	Zhōngguo zì	Chinese character	b:7-2
+有的		yǒude	some	b:7-2
+就是说	就是說	jiùshi shuō	that is to say	b:7-2
+中国话	中國話	Zhōngguo huà	spoken Chinese	b:7-2
+广东话	廣東話	Guǎngdōng huà	Cantonese dialect	b:7-2
+上海话	上海話	Shànghǎi huà	Shanghainese dialect	b:7-2
+台湾话	台灣話	Táiwān huà	Taiwanese dialect	b:7-2
+有的…有的…		yǒude…yǒude…	some...others...	b:7-2
+时	時	shí	time; when; hour, o'clock; hour, o'clock (written Chinese)	b:7-3
+候		hòu	wait	b:7-3
+时候	時候	shíhou	time	b:7-3
+始		shǐ	begin	b:7-3
+开始	開始	kāishǐ	begin; in the beginning	b:7-3
+和		hé	and, with; peace, harmony	b:7-3
+又		yòu	again	b:7-3
+一起		yìqǐ	together	b:7-3
+一个人	一個人	yíge rén	by oneself, alone	b:7-3
+还不到	還不到	hái bú dào	have not yet reached (e.g., a certain age)	b:7-3
+什么时候	什麼時候	shénme shíhou	what time?	b:7-3
+有的时候	有的時候	yǒude shíhou	sometimes	b:7-3
+到…来	到…來	dào…lái	come to	b:7-3
+到…去		dào…qù	go to...	b:7-3
+和…一起		hé…yìqǐ	together with...	b:7-3,i:13-2
+从	從	cóng	from; follow	b:7-4
+前		qián	in front, front; before	b:7-4
+以前		yǐqián	before, formerly	b:7-4
+前边	前邊	qiánbian	in front; front	b:7-4
+前面		qiánmian	in front; front	b:7-4
+前头	前頭	qiántou	in front; front	b:7-4
+从前	從前	cóngqián	in the past, formerly	b:7-4
+前天		qiántiān	day before yesterday	b:7-4
+前年		qiánnián	year before last	b:7-4
+后	後	hòu	in back, back; after	b:7-4,i:19-4
+以后	以後	yǐhòu	in the future	b:7-4
+后边	後邊	hòubian	in back, back	b:7-4
+后面	後面	hòumian	in back, back	b:7-4
+后头	後頭	hòutou	in back, back	b:7-4
+后来	後來	hòulái	afterwards, later	b:7-4
+后天	後天	hòutiān	day after tomorrow	b:7-4
+后年	後年	hòunián	year after next	b:7-4
+之		zhī	(particle in written-style Chinese, often equivalent to spoken -de)	b:7-4
+之前		…zhīqián	before..., ...ago	b:7-4
+听	聽	tīng	listen, hear	b:7-4
+听说	聽說	tīngshuō	hear of, hear it said that	b:7-4
+好听	好聽	hǎotīng	be nice to listen to, pretty (of music, voices, sounds); be nice-sounding, pretty	b:7-4,i:20-1
+觉	覺	jué	feel	b:7-4
+觉得	覺得	juéde	feel	b:7-4
+从…来	從…來	cóng…lái	come from	b:7-4
+…之后	…之後	…zhīhòu	after, in	b:7-4
+怎		zěn	how	b:8-1
+怎么	怎麼	zěnme	how (pronounced zěmme)	b:8-1,b:8-3
+往		wǎng	go toward; to, toward	b:8-1
+离	離	lí	leave; distant from, from; be distant from, from	b:8-1
+远	遠	yuǎn	far away; be far away	b:8-1
+近		jìn	close, near; be close, near	b:8-1
+概		gài	approximate, general	b:8-1
+大概		dàgài	probably, about	b:8-1
+过	過	guò	pass, go by; (indicates motion past or by)	b:8-1,i:11-3
+天安门	天安門	Tiān'ānmén	Tiananmen	b:8-1
+北京饭店	北京飯店	Běijīng Fàndiàn	Beijing Hotel	b:8-1
+走路		zǒulù	walk	b:8-1
+的话	的話	…-de huà	if...	b:8-1
+左右		zuǒyòu	about, approximately	b:8-1
+东方	東方	dōngfāng	east, the East	b:8-1
+南方		nánfāng	south, the South	b:8-1
+西方		xīfāng	west, the West	b:8-1
+北方		běifāng	north, the North	b:8-1
+东方人	東方人	Dōngfāng rén	Asian person	b:8-1
+南方人		nánfāng rén	southerner	b:8-1
+西方人		Xīfāng rén	Western person	b:8-1
+北方人		běifāng rén	northerner	b:8-1
+南方话	南方話	nánfāng huà	southern speech	b:8-1
+北方话	北方話	běifāng huà	northern speech	b:8-1
+去…怎么走	去…怎麼走	qù…zěnme zǒu	how do you get to	b:8-1
+离…很远	離…很遠	lí…hěn yuǎn	be far from	b:8-1
+离…很近	離…很近	lí…hěn jìn	be close to...	b:8-1
+汽		qì	steam, vapor, gas	b:8-2
+车	車	chē	wheeled machine, vehicle; vehicle (car, taxi, bus, bicycle); Che (also Cha or Tcha, a common Korean surname)	b:8-2
+车子	車子	chēzi	car, vehicle	b:8-2
+汽车	汽車	qìchē	car, vehicle	b:8-2
+首		shǒu	head; chief, capital	b:8-2
+首都		shǒudū	capital (city)	b:8-2
+机	機	jī	opportunity; machine	b:8-2
+机会	機會	jīhui	opportunity, chance	b:8-2
+场	場	chǎng	place; (measure for a showing of a movie)	b:8-2,i:20-3
+机场	機場	jīchǎng	airport	b:8-2
+等		děng	wait; wait, wait for; as soon as; once	b:8-2,i:17-2
+好的		hǎode	all right, O.K.	b:8-2
+门口	門口	ménkǒu	doorway, entrance	b:8-2
+姓名		xìngmíng	first and last name	b:8-2
+北外		Běiwài	(abbreviation for Beijing Foreign Studies University)	b:8-2
+外国	外國	wàiguo	foreign country; foreign language	b:8-2
+汽车公司	汽車公司	qìchē gōngsī	car company, taxi company	b:8-2
+首都机场	首都機場	Shǒudū Jīchǎng	Capital Airport	b:8-2
+外国人	外國人	wàiguó rén	foreigner	b:8-2
+外国话	外國話	wàiguó huà	foreign language	b:8-2
+打		dǎ	hit, beat; play (a sport)	b:8-3,i:21-1
+的		dī	(bound form) a taxi; a cab	b:8-3
+打的		dǎdī	take a taxi	b:8-3
+电	電	diàn	electricity; lightning	b:8-3,i:17-4
+电话	電話	diànhuà	telephone	b:8-3
+班		bān	class; shift; Ban	b:8-3
+班上		bānshang	in a class	b:8-3
+上班		shàngbān	go to work, work	b:8-3
+下班		xiàbān	get off from work	b:8-3
+间	間	jiān	between, during; space or time in between; (measure for rooms)	b:8-3,i:17-3
+时间	時間	shíjiān	time	b:8-3
+交		jiāo	hand over; intersect	b:8-3
+通		tōng	through, open; connect	b:8-3
+交通		jiāotōng	traffic	b:8-3
+通知		tōngzhī	notify	b:8-3
+通县	通縣	Tōng Xiàn	Tong County	b:8-3
+打电话	打電話	dǎ diànhuà	make a telephone call	b:8-3
+中文班		Zhōngwén bān	Chinese class	b:8-3
+司机	司機	sījī	driver, chauffeur	b:8-3
+小时	小時	xiǎoshí	hour	b:8-3
+上下班时间	上下班時間	shàngxiàbān shíjiān	the time when one goes to or gets off from work	b:8-3
+件		jiàn	(for pieces of luggage, matters, etc.)	b:8-4
+一件事		yíjiàn shì	a matter, a thing (abstract)	b:8-4
+行		xíng	walk, go; all right, O.K.; be all right, be O.K.	b:8-4
+不行		bù xíng	it won't do; no	b:8-4
+行李		xíngli	luggage, baggage	b:8-4
+需		xū	need	b:8-4
+需要		xūyào	need	b:8-4
+只		zhǐ	only	b:8-4
+只好		zhǐhǎo	have no choice but, can only	b:8-4
+换	換	huàn	change, exchange; change, change to, exchange	b:8-4
+换车	換車	huàn chē	change (to other) buses, change trains	b:8-4
+换钱	換錢	huàn qián	change money	b:8-4
+换人	換人	huàn rén	change (to other) people	b:8-4
+条	條	tiáo	long and narrow piece of something; (for streets, alleys)	b:8-4
+条子	條子	tiáozi	note (written on a strip of paper)	b:8-4
+找钱	找錢	zhǎoqián	give (sb.) change	b:8-4
+别的	別的	biéde	other, another	b:8-4
+开车	開車	kāichē	drive a car	b:8-4
+半天		bàntiān	half the day, a long time	b:8-4
+行不行		xíng bu xíng	Is it O.K. or is it not O.K.?	b:8-4
+一件行李		yíjiàn xíngli	a piece of luggage	b:8-4
+换工作	換工作	huàn gōngzuò	change jobs	b:8-4
+一条路	一條路	yìtiáo lù	a road	b:8-4
+从…到…	從…到…	cóng…dào…	from...to...	b:8-4
+平		píng	even, balanced, flat; calm, peaceful; Ping; be flat, even; tied (score)	b:9-1,i:21-3
+和平		hépíng	peace	b:9-1
+本		běn	root; this; (measure for books, dictionaries)	b:9-1,i:12-2
+本地		běndì	this place, here	b:9-1
+本地人		běndì rén	person from this area, a local person	b:9-1
+日本		Rìběn	Japan	b:9-1
+日本人		Rìběn rén	Japanese person	b:9-1
+直		zhí	straight; be straightforward	b:9-1,i:18-3
+一直		yìzhí	straight; always, all along	b:9-1,i:15-2
+分		fēn	divide; minute; cent, fen; cent, fen (unit of currency); divide, separate; part, fraction	b:9-1,i:14-3,i:20-2
+清		qīng	clear; Qing (Dynasty)	b:9-1
+楚		chǔ	clear; Chu	b:9-1
+清楚		qīngchu	be clear, be clear about; clear	b:9-1,i:17-3
+路口		lùkǒu	intersection	b:9-1
+和平东路	和平東路	Hépíng Dōng Lù	Heping East Road	b:9-1
+日本话	日本話	Rìběn huà	Japanese language	b:9-1
+一分钟	一分鐘	yìfēn zhōng	one minute	b:9-1
+一分钱	一分錢	yìfēn qián	one cent, one penny, one fen	b:9-1
+共		gòng	altogether	b:9-2
+公共		gōnggòng	public	b:9-2
+一共		yígòng	in all	b:9-2
+站		zhàn	station, stop	b:9-2
+车站	車站	chēzhàn	bus stop	b:9-2
+然		rán	thus	b:9-2
+然后	然後	ránhòu	afterward, then	b:9-2
+动	動	dòng	move	b:9-2
+物		wù	thing, matter	b:9-2
+动物	動物	dòngwù	animal (lit. moving thing)	b:9-2
+园	園	yuán	garden, park, orchard	b:9-2
+电车	電車	diànchē	street car, trolley, tram	b:9-2
+上车	上車	shàngchē	get on a vehicle	b:9-2
+公共汽车	公共汽車	gōnggòng qìchē	public bus, bus	b:9-2
+北京站		Běijīng Zhàn	Beijing Railway Station	b:9-2
+北京西站		Běijīng Xī Zhàn	Beijing West Railway Station	b:9-2
+先…然后…	先…然後…	xiān…ránhòu…	first…then	b:9-2
+动物园	動物園	dòngwùyuán	Zoo (bus station); zoo	b:9-2
+买	買	mǎi	buy	b:9-3
+卖	賣	mài	sell	b:9-3
+买卖	買賣	mǎimài	buying and selling, business	b:9-3
+票		piào	ticket	b:9-3
+张	張	zhāng	(for flat objects like tables, name cards); Zhang, Chang (also Jhang or Gang, a common Korean surname)	b:9-3
+刚	剛	gāng	just now; just now, just	b:9-3
+刚刚	剛剛	gānggāng	just now, just	b:9-3
+毛		máo	hair, fur; ten cents; Mao; ten cents, dime; feather, fur, hair (on body)	b:9-3,i:21-1
+一张票	一張票	yìzhāng piào	a ticket	b:9-3
+一毛钱	一毛錢	yìmáo qián	ten cents, a dime	b:9-3
+早		zǎo	be early; good morning	b:9-4,b:10-1
+早上		zǎoshang	in the morning	b:9-4
+早饭	早飯	zǎofàn	breakfast	b:9-4
+着		zháo	(indicates action of verb is realized)	b:9-4
+着		zhe	(indicates continuous aspect)	b:9-4
+记	記	jì	remember; record; record, write down	b:9-4,i:17-2
+记得	記得	jìde	remember	b:9-4
+心		xīn	heart, mind	b:9-4
+小心		xiǎoxīn	be careful (lit. make the heart small)	b:9-4
+中心		zhōngxīn	center	b:9-4
+准	準	zhǔn	be accurate	b:9-4,b:10-1
+备	備	bèi	prepare	b:9-4
+准备	準備	zhǔnbèi	prepare, get ready; plan, intend	b:9-4
+车票	車票	chēpiào	bus ticket	b:9-4
+月票		yuèpiào	monthly ticket	b:9-4
+下车	下車	xiàchē	get off a vehicle	b:9-4
+找到		zhǎodào	look for and find, find	b:9-4
+找着	找著	zhǎozháo	look for and find, find	b:9-4
+找不着	找不著	zhǎobuzháo	look for and can't find, can't find	b:9-4
+中文中心		Zhōngwén zhōngxīn	Chinese language center	b:9-4
+越		yuè	exceed	b:10-1
+越南		Yuènán	Vietnam	b:10-1
+最		zuì	most	b:10-1
+最近		zuìjìn	recently; in the near future	b:10-1
+最后	最後	zuìhòu	in the end, finally	b:10-1
+温	溫	wēn	warm, mild; Wen	b:10-1
+温州	溫州	Wēnzhōu	important city in Zhejiang Province	b:10-1
+低		dī	low; be low	b:10-1
+最低温	最低溫	zuìdīwēn	low(est) temperature	b:10-1
+度		dù	degree (of temperature)	b:10-1
+几度	幾度	jǐdù	how many degrees?	b:10-1
+二十八度		èrshibādù	twenty-eight degrees	b:10-1
+温度	溫度	wēndù	temperature	b:10-1
+最高		zuì gāo	tallest; highest	b:10-1
+定		dìng	settle, determine; reserve, book; decide; fixed, settled	b:10-1,i:14-3,i:17-1,i:22-4
+一定		yídìng	definitely	b:10-1
+不一定		bù yídìng	not necessarily	b:10-1
+所以说	所以說	suóyi shuō	so, therefore	b:10-1
+可能		kěnéng	be possible	b:10-1
+越来越	越來越	yuè lái yuè	more and more	b:10-1
+越南文		Yuènánwén	written Vietnamese language	b:10-1
+越南话	越南話	Yuènán huà	spoken Vietnamese language	b:10-1
+越南人		Yuènán rén	Vietnamese person	b:10-1
+最高温	最高溫	zuìgāowēn	high temperature	b:10-1
+最高温度	最高溫度	zuì gāo wēndù	high temperature	b:10-1
+最低温度	最低溫度	zuì dī wēndù	low temperature	b:10-1
+从…开始	從…開始	cóng…kāishǐ	starting from...	b:10-1
+气	氣	qì	gas, air	b:10-2
+天气	天氣	tiānqi	be weather	b:10-2
+生气	生氣	shēngqì	get angry	b:10-2
+冷		lěng	cold; be cold	b:10-2
+热	熱	rè	hot; be hot	b:10-2
+死		sǐ	die; to the point of death	b:10-2,i:11-1
+干	乾	gān	dry; be dry	b:10-2
+正		zhèng	just	b:10-2
+很少		hěn shǎo	seldom	b:10-2
+又…又…		yòu…yòu…	both…and	b:10-2
+不…也不…		bù…yě bù…	neither…nor	b:10-2
+这么说	這麼說	zhème shuō	saying it like this; then	b:10-2
+热得要死	熱得要死	rède yào sǐ	so hot one will die, be very hot	b:10-2
+样	樣	yàng	kind, variety; way, manner	b:10-3,i:12-1
+样子	樣子	yàngzi	way, appearance	b:10-3
+这样	這樣	zhèiyang	this way, like this (also zhèyang)	b:10-3
+那样	那樣	nèiyang	that way, like that (also nàyang)	b:10-3
+进	進	jìn	enter, go forward, advance	b:10-3
+请进	請進	qǐng jìn	please come in	b:10-3
+进来	進來	jìnlái	come in	b:10-3
+进去	進去	jìnqu	go in	b:10-3
+雨		yǔ	rain	b:10-3
+下雨		xiàyǔ	rain	b:10-3
+但		dàn	but	b:10-3,i:15-2
+但是		dànshi	but	b:10-3
+不但		búdàn	not only	b:10-3
+其		qí	its, his, her, their	b:10-3
+其他		qítā	other	b:10-3
+实	實	shí	real, solid, true	b:10-3
+其实	其實	qíshí	actually	b:10-3
+实在	實在	shízài	really, truly	b:10-3
+天天		tiāntiān	every day	b:10-3,i:19-1
+出去		chūqu	go out; out	b:10-3,i:17-3
+上		shang	up, on	b:10-3
+这样子	這樣子	zhèiyangzi	this way, like this	b:10-3
+那样子	那樣子	nèiyangzi	that way, like that	b:10-3
+怎么样	怎麼樣	zěnmeyàng	how, in what way	b:10-3
+好像…的样子	好像…的樣子	hǎoxiàng…-de yàngzi	it seems like	b:10-3
+走进来	走進來	zǒujìnlái	come walking in	b:10-3
+走进去	走進去	zǒujìnqù	go walking in	b:10-3
+毛毛雨		máomaoyǔ	light rain	b:10-3
+下毛毛雨		xià máomaoyǔ	drizzle	b:10-3
+出门	出門	chūmén	go outside, go out	b:10-3
+出来	出來	chūlái	come out	b:10-3
+看出来	看出來	kànchūlái	know something by looking	b:10-3
+看不出来	看不出來	kànbuchūlái	can't tell by looking	b:10-3
+岸		àn	coast, shore, bank	b:10-4
+东岸	東岸	dōngàn	east coast	b:10-4
+西岸		xī'àn	west coast	b:10-4
+两岸	兩岸	liǎng'àn	the two shores (term for the two sides of the Taiwan Straits, i.e., mainland China and Taiwan)	b:10-4
+错	錯	cuò	mistake, wrong; be wrong; error, mistake	b:10-4,i:22-3
+说错	說錯	shuōcuò	say something wrong	b:10-4
+不错	不錯	bú cuò	not bad, quite good	b:10-4
+阳	陽	yáng	sun	b:10-4
+太阳	太陽	tàiyáng	sun	b:10-4
+贵阳	貴陽	Guìyáng	Guiyang (capital of Guizhou Province)	b:10-4
+晚		wǎn	evening; late; be late	b:10-4,i:18-3
+晚上		wǎnshang	in the evening	b:10-4
+晚饭	晚飯	wǎnfàn	dinner, evening meal	b:10-4
+已		yǐ	already	b:10-4
+经	經	jīng	pass through	b:10-4
+已经	已經	yǐjīng	already	b:10-4
+气候	氣候	qìhou	climate	b:10-4
+难过	難過	nánguò	be sad	b:10-4
+出太阳	出太陽	chū tàiyáng	the sun comes/is out	b:10-4
+阳明山	陽明山	Yángmíng Shān	Yangming Mountain	b:10-4
+…的时候	…的時候	…-de shíhou	when...	b:10-4
+没有…这么…	沒有…這麼…	méiyou…zhème…	A is not as C as B	b:10-4
+快		kuài	fast, quick; soon, quickly; happy; be fast, quick	i:11-1
+慢		màn	slow; haughty, rude; be slow	i:11-1
+慢走		màn zǒu	take care	i:11-1
+题	題	tí	topic; problem	i:11-1
+问题	問題	wèntí	question; problem	i:11-1
+没问题	没問題	méi wèntí	no problem	i:11-1
+放		fàng	put; let go, set free; put, place	i:11-1,i:14-2
+放心		fàngxīn	relax	i:11-1
+解		jiě	loosen	i:11-1
+解放		jiěfàng	liberate, emancipate	i:11-1
+解放前		jiěfàng qián	before liberation, pre-liberation (i.e., before 1949 Chinese Communist revolution)	i:11-1
+解放后	解放後	jiěfàng hòu	after liberation (i.e., after 1949)	i:11-1
+决	決	jué	decide	i:11-1
+解决	解決	jiějué	solve, resolve	i:11-1
+决定	決定	juédìng	decide, determine; decision	i:11-1
+久		jiǔ	for a long time; be long (of time)	i:11-2
+好久		hǎo jiǔ	for a very long time	i:11-2
+多久		duō jiǔ	for how long?	i:11-2
+完		wán	finish, complete	i:11-2
+卖完	賣完	màiwán	finish selling, be sold out	i:11-2
+吃完		chīwán	finish eating	i:11-2
+说完话	說完話	shuōwán huà	finish talking	i:11-2
+或		huò	or	i:11-2
+或是		huòshi	or	i:11-2
+者		zhě	person who does something	i:11-2
+或者		huòzhě	or	i:11-2
+记者	記者	jìzhě	reporter, journalist	i:11-2
+作者		zuòzhě	author, writer	i:11-2
+再		zài	again, further; again, further, more	i:11-2
+见	見	jiàn	see; see, perceive	i:11-2,i:12-4
+再见	再見	zàijiàn	good-bye	i:11-2
+好久不见	好久不見	hǎo jiǔ bú jiàn	long time no see	i:11-2
+明天见	明天見	míngtiān jiàn	see you tomorrow	i:11-2
+对面	對面	duìmiàn	across, across from	i:11-2
+公车	公車	gōngchē	bus	i:11-2
+老外		lǎowài	foreigner	i:11-2
+要不然		yàoburán	otherwise, or	i:11-2
+转	轉	zhuǎn	turn, revolve; go around; transfer (on the telephone)	i:11-3,i:17-2
+左转	左轉	zuǒ zhuǎn	turn left	i:11-3
+往右转	往右轉	wàng yòu zhuǎn	turn toward the right	i:11-3
+转进来	轉進來	zhuǎnjìnlai	turn in	i:11-3
+转来转去	轉來轉去	zhuànlái zhuànqù	turn back and forth	i:11-3
+跟		gēn	with, and; heel	i:11-3,i:13-3
+我跟你		wǒ gēn nǐ	you and I	i:11-3
+我跟你走		wǒ gēn nǐ zǒu	I'll go with you	i:11-3
+跟…说	跟…說	gēn…shuō	say to, tell (someone something); repeat after someone	i:11-3
+讲	講	jiǎng	speak, say, explain; speak, say, talk about, explain; tell the story of; be about	i:11-3,i:20-3
+讲话	講話	jiǎnghuà	speak	i:11-3
+跟…讲	跟…講	gēn…jiǎng	say to, tell (someone something)	i:11-3
+我跟你讲	我跟你講	wǒ gēn nǐ jiǎng	I say to you; let me tell you	i:11-3
+具		jù	implement, tool	i:11-3
+家具		jiājù	furniture	i:11-3
+家具店		jiājù diàn	furniture store	i:11-3
+手		shǒu	hand	i:11-3
+左手		zuǒshǒu	left hand	i:11-3
+右手		yòushǒu	right hand	i:11-3
+左手边	左手邊	zuǒshǒubiān	left-hand side	i:11-3
+右手边	右手邊	yòushǒubiān	right-hand side	i:11-3
+房		fáng	house; room; Fang	i:11-3
+房子		fángzi	house	i:11-3
+房间	房間	fángjiān	room	i:11-3
+错过	錯過	cuòguo	miss (a bus, an opportunity, etc.)	i:11-3
+看到		kàndào	see	i:11-3
+一会儿见	一會兒見	yìhuǐr jiàn	see you in a while	i:11-3
+找来找去	找來找去	zhǎolái zhǎoqù	look all over	i:11-3
+怎么也不	怎麼也不	zěnme…yě bù	no matter how hard...don't	i:11-3
+怎么也没	怎麼也沒	zěnme…yě méi	no matter how hard...didn't	i:11-3
+…来…去	…來…去	…lái…qù	VERB all over	i:11-3
+加		jiā	add	i:11-4
+加州		Jiāzhōu	California	i:11-4
+油		yóu	oil; gasoline	i:11-4
+加油		jiāyóu	add gasoline, refuel, tank up; All power to you!, Hang in there! (said when rooting for someone or to encourage them)	i:11-4
+加油站		jiāyóuzhàn	gas station	i:11-4
+汽油		qìyóu	gasoline	i:11-4
+满	滿	mǎn	full; fill; be full; reach a certain age or time limit	i:11-4,i:14-2
+加满	加滿	jiāmǎn	add to the point where something is full	i:11-4
+满人	滿人	Mǎnrén	Manchu (Chinese minority people)	i:11-4
+特		tè	especially	i:11-4
+特别	特別	tèbié	especially	i:11-4
+价	價	jià	price	i:11-4
+价钱	價錢	jiàqián	price	i:11-4
+油价	油價	yóujià	price of gasoline	i:11-4
+半价	半價	bànjià	half price	i:11-4
+讲价钱	講價錢	jiǎng jiàqián	discuss a price, bargain	i:11-4
+讲价	講價	jiǎngjià	discuss a price, bargain	i:11-4
+停		tíng	stop	i:11-4
+停车	停車	tíngchē	stop a car; park	i:11-4
+停车场	停車場	tíngchēchǎng	parking lot	i:11-4
+好了		hǎole	all right, O.K.	i:11-4
+又要了		yòu yào…le	will...again	i:11-4
+根		gēn	root; (measure for long, thin things)	i:12-1
+一根毛		yìgēn máo	a hair (on the body)	i:12-1
+根本		gēnběn	basically, fundamentally	i:12-1
+拿		ná	take; hold	i:12-1
+拿好		náhǎo	hold on to well, hold firmly	i:12-1
+加拿大		Jiā'nádà	Canada	i:12-1
+加拿大人		Jiā'nádà rén	Canadian person	i:12-1
+专	專	zhuān	special; expert	i:12-1
+专家	專家	zhuānjiā	specialist, expert	i:12-1
+业	業	yè	business, industry; course of study; undertaking	i:12-1
+专业	專業	zhuānyè	major (in college)	i:12-1
+作业	作業	zuòyè	homework	i:12-1
+办	辦	bàn	do; handle, take care of	i:12-1
+办事	辦事	bànshì	take care of matters	i:12-1
+法		fǎ	way, method	i:12-1
+法子		fázi	way, method	i:12-1
+办法	辦法	bànfǎ	way of managing or handling something	i:12-1
+做法		zuòfǎ	way of doing something	i:12-1
+法国	法國	Fǎguo	France	i:12-1
+法国人	法國人	Fǎguo rén	French person	i:12-1
+法文		Fǎwén	written French	i:12-1
+生物		shēngwù	biology	i:12-1
+天文		tiānwén	astronomy	i:12-1
+文学	文學	wénxué	literature	i:12-1
+比较文学	比較文學	bǐjiào wénxué	comparative literature	i:12-1
+从…起	從…起	cóng…qǐ	starting from..., beginning from...	i:12-1
+想		xiǎng	think; want; want to, would like to	i:12-2
+想想看		xiángxiang kàn	try and think	i:12-2
+想要		xiǎngyào	want to, would like to	i:12-2
+种	種	zhǒng	seed; kind	i:12-2
+这种	這種	zhèizhǒng	this kind	i:12-2
+那种	那種	nèizhǒng	that kind	i:12-2
+哪种	哪種	něizhǒng	which kind?	i:12-2
+一种	一種	yìzhǒng	a kind of	i:12-2
+书	書	shū	book	i:12-2
+一本书	一本書	yìběn shū	one book	i:12-2
+书店	書店	shūdiàn	bookstore	i:12-2
+书房	書房	shūfáng	study	i:12-2
+看书	看書	kànshū	read a book; read books, read	i:12-2,i:20-1
+些		xiē	some	i:12-2
+有些人		yǒu xiē rén	(there are) some people (who...)	i:12-2
+这些	這些	zhèixiē	these	i:12-2
+那些		nèixiē	those	i:12-2,i:22-2
+哪些		něixiē	which ones?	i:12-2
+一些		yìxiē	some	i:12-2,i:17-4
+报	報	bào	newspaper	i:12-2,i:17-3
+报上	報上	bàoshang	in the newspaper	i:12-2
+看报	看報	kànbào	read a newspaper	i:12-2
+纸	紙	zhǐ	paper	i:12-2
+一张纸	一張紙	yìzhāng zhǐ	a piece of paper	i:12-2
+报纸	報紙	bàozhǐ	newspaper	i:12-2
+本子		běnzi	notebook	i:12-2
+外国专家	外國專家	wàiguo zhuānjiā	foreign expert	i:12-2
+才		cái	not until, then and only then, just	i:12-3
+斤		jīn	catty (unit of weight, about 1 1/3 lbs.); 500 grams in mainland China, 600 grams in Taiwan	i:12-3
+半斤		bànjīn	half a catty	i:12-3
+公斤		gōngjīn	kilogram	i:12-3
+菜		cài	vegetable; dish of food	i:12-3,i:14-1
+中国菜	中國菜	Zhōngguo cài	Chinese food	i:12-3
+生菜		shēngcài	lettuce	i:12-3
+菜场	菜場	càichǎng	food market, greenmarket, marketplace	i:12-3
+菜市场	菜市場	càishìchǎng	food market, greenmarket, marketplace	i:12-3
+白		bái	white; Bai; be white	i:12-3
+白菜		báicài	cabbage	i:12-3
+白天		báitiān	during the day, daytime	i:12-3
+白人		Báirén	White (person), Caucasian	i:12-3
+长白山	長白山	Chángbái Shān	Changbai Mountains (on the border between China and North Korea)	i:12-3
+保		bǎo	protect; guarantee	i:12-3
+证	證	zhèng	evidence; prove	i:12-3
+保证	保證	bǎozhèng	guarantee	i:12-3
+进口	進口	jìnkǒu	import	i:12-3
+出口		chūkǒu	export; exit	i:12-3,i:13-2
+多谢	多謝	duō xiè	thanks	i:12-3
+怎么这么	怎麼這麼	zěnme zhème…	how come so...?	i:12-3
+怎么那么	怎麼那麼	zěnme nàme…	how come so...?	i:12-3
+总	總	zǒng	collect; unite; sum up; always	i:12-4
+总共	總共	zǒnggòng	altogether, in all	i:12-4
+包		bāo	wrap; Bao	i:12-4
+包起来	包起來	bāoqilai	wrap up	i:12-4
+公事包		gōngshìbāo	briefcase, attaché case	i:12-4
+水		shuǐ	water	i:12-4,i:16-4
+冷水		lěng shuǐ	cold water	i:12-4
+热水	熱水	rè shuǐ	hot water	i:12-4
+香水		xiāngshuǐ	perfume (lit. fragrant water)	i:12-4
+口水		kǒushuǐ	saliva (lit. mouth water)	i:12-4
+果		guǒ	fruit	i:12-4
+水果		shuǐguǒ	fruit	i:12-4
+语	語	yǔ	language	i:12-4
+国语	國語	Guóyǔ	Mandarin (language)	i:12-4
+日语	日語	Rìyǔ	Japanese (language)	i:12-4
+法语	法語	Fǎyǔ	French (language)	i:12-4
+越南语	越南語	Yuènányǔ	Vietnamese (language)	i:12-4
+美语	美語	Měiyǔ	American English	i:12-4
+外国语	外國語	wàiguoyǔ	foreign language	i:12-4
+北京外国语大学	北京外國語大學	Běijīng Wàiguoyǔ Dàxué	Beijing Foreign Studies University	i:12-4
+言		yán	speech, word	i:12-4
+语言	語言	yǔyán	language	i:12-4
+语言学	語言學	yǔyánxué	linguistics	i:12-4
+方言		fāngyán	dialect	i:12-4
+北京语言大学	北京語言大學	Běijīng Yǔyán Dàxué	Beijing Language & Culture University	i:12-4
+看见	看見	kànjian	see	i:12-4
+听见	聽見	tīngjian	hear	i:12-4
+听到	聽到	tīngdào	hear	i:12-4
+有钱	有錢	yǒuqián	be rich	i:12-4
+比…得多		bǐ…de duō	A is/are much more...than B	i:12-4
+切		qiē	cut, slice	i:13-1
+肉		ròu	meat	i:13-1
+牛		niú	ox, cow; Niu; Niu (lit. cow)	i:13-1,i:18-1
+牛肉		niúròu	beef	i:13-1
+牛油		niúyóu	butter	i:13-1
+极	極	jí	utmost, very, extremely	i:13-1
+…极了	…極了	jíle	extremely	i:13-1
+近极了	近極了	jìnjíle	extremely close	i:13-1
+好极了	好極了	hǎojíle	Great! Fantastic!	i:13-1
+食		shí	eat	i:13-1
+品		pǐn	goods, product	i:13-1
+食品		shípǐn	food product, groceries	i:13-1
+食品店		shípǐn diàn	grocery store	i:13-1
+面包	麵包	miànbāo	bread	i:13-1
+面包店	麵包店	miànbāo diàn	bakery	i:13-1
+一点也不…	一點也不…	yìdiǎn yě bù…	not at all, not the least bit	i:13-1
+土		tǔ	earth	i:13-2
+土司		tǔsī	white bread	i:13-2
+土地		tǔdì	soil, earth, land, territory	i:13-2
+节	節	jié	restrict, control; economize	i:13-2
+节省	節省	jiéshěng	save; be frugal, thrifty	i:13-2
+入		rù	enter	i:13-2
+主		zhǔ	master, host, lord; main	i:13-2
+主张	主張	zhǔzhāng	advocate, be in favor of	i:13-2
+意		yì	meaning, intention	i:13-2
+主意		zhǔyì	idea, plan	i:13-2
+思		sī	think	i:13-2
+意思		yìsi	meaning; intention	i:13-2,i:18-3
+有意思		yǒu yìsi	be interesting	i:13-2
+没意思	沒意思	méi yìsi	be uninteresting	i:13-2
+不好意思		bù hǎo yìsi	be embarrassing, be embarrassed	i:13-2
+比起来	比起來	bíqilai	compare	i:13-2
+和		hàn	with; and (Hàn is the pronunciation of the word in Taiwan; in Beijing it is pronounced hé.)	i:13-2,i:21-1
+慢慢来	慢慢來	mànmàn lái	take your time	i:13-2
+什么的	什麼的	…shénmede	...and so on	i:13-2
+为了	爲了	wèile	in order to, for	i:13-2
+一年比一年贵	一年比一年貴	yìnián bǐ yìnián guì	more expensive year by year	i:13-2
+进入	進入	jìnrù	enter, come in	i:13-2
+跟…比起来	跟…比起來	gēn…bíqilai	comparing A and B	i:13-2
+会…的	會…的	huì…-de	be likely to, would, will	i:13-2
+一…比一…		yī…bǐ yī…	one...more...than the next	i:13-2
+双	雙	shuāng	pair	i:13-3
+一双	一雙	yìshuāng	a pair	i:13-3
+双号	雙號	shuānghào	even number (cf. 388 for odd number)	i:13-3
+双人房	雙人房	shuāngrénfáng	double room (as in a hotel)	i:13-3
+鞋		xié	shoe	i:13-3
+一双鞋	一雙鞋	yìshuāng xié	a pair of shoes	i:13-3
+雨鞋		yǔxié	rain shoes	i:13-3
+高跟鞋		gāogēnxié	high-heel shoes	i:13-3
+鞋店		xiédiàn	shoe store	i:13-3
+鞋厂	鞋廠	xiéchǎng	shoe factory	i:13-3
+黑		hēi	black; be black	i:13-3
+黑人		Hēirén	Black (person)	i:13-3
+色		sè	color	i:13-3
+黑色		hēisè	the color black	i:13-3
+白色		báisè	the color white	i:13-3
+穿		chuān	wear; put on, wear (shoes, clothes)	i:13-3
+算		suàn	reckon, calculate; consider as; be considered as being	i:13-3,i:16-4
+算钱	算錢	suànqián	calculate money, figure a price	i:13-3
+大小		dàxiǎo	size	i:13-3
+上市		shàngshì	come on the market	i:13-3
+完全		wánquán	completely	i:13-3
+一样	一樣	yíyàng	one kind; the same	i:13-3
+…是…但是…		…shi…dànshi…	A is A alright, but...	i:13-3
+跟…一样	跟…一樣	gēn…yíyàng	A is the same as B; A and B are the same	i:13-3
+入口		rùkǒu	entrance	i:13-3
+应	應	yīng	should	i:13-4
+该	該	gāi	should, ought	i:13-4
+应该	應該	yīnggāi	should	i:13-4
+该你了	該你了	gāi nǐ le	it's your turn	i:13-4
+衣		yī	clothing; Yi	i:13-4
+毛衣		máoyī	sweater	i:13-4
+大衣		dàyī	overcoat	i:13-4
+雨衣		yǔyī	raincoat	i:13-4
+服		fú	clothing	i:13-4
+衣服		yīfu	clothes	i:13-4
+如		rú	if; be like, equal	i:13-4
+如果		rúguǒ	if	i:13-4
+如果…的话	如果…的話	rúguǒ…de huà	if	i:13-4
+内	內	nèi	inside, within	i:13-4
+…以内	…以內	…yǐnèi	within...	i:13-4
+…之内	…之內	…zhīnèi	within...	i:13-4
+三天之内	三天之內	sāntiān zhīnèi	within three days	i:13-4
+内衣	內衣	nèiyī	underwear	i:13-4
+本来	本來	běnlái	originally	i:13-4
+手表	手錶	shǒubiǎo	wristwatch	i:13-4
+刚好	剛好	gānghǎo	it just happens that	i:13-4
+过来	過來	guòlai	come over; (indicates movement from there to here)	i:13-4
+过去	過去	guòqu	go over, pass by; (indicates movement from here to there)	i:13-4
+拿来	拿來	nálai	bring over	i:13-4
+拿去		náqu	take over	i:13-4
+拿过去	拿過去	náguoqu	take over	i:13-4
+现金	現金	xiànjīn	cash	i:13-4
+小男生		xiǎo nánshēng	little boy	i:13-4
+小女生		xiǎo nǚshēng	little girl	i:13-4
+随	隨	suí	follow; Sui	i:14-1
+便		biàn	convenient	i:14-1
+随便	隨便	suíbiàn	as you wish; be casual, informal	i:14-1
+便鞋		biànxié	slipper	i:14-1
+大便		dàbiàn	defecate (lit. big convenience); feces	i:14-1
+小便		xiǎobiàn	urinate (lit. small convenience); urine	i:14-1
+用		yòng	use; need to; using; with	i:14-1,i:20-2
+用完		yòngwán	finish using	i:14-1
+不用		bú yòng	don't need to	i:14-1
+不用谢	不用謝	bú yòng xiè	you don't need to thank me	i:14-1
+不用找了		bú yòng zhǎole	you don't need to give change	i:14-1
+公用		gōngyòng	public	i:14-1
+够	夠	gòu	enough; be enough; reach (by stretching)	i:14-1,i:16-3
+爸		bà	dad, daddy	i:14-1
+爸爸		bàba	dad, daddy	i:14-1
+妈	媽	mā	mom; mom, mommy	i:14-1
+妈妈	媽媽	māma	mom, mommy	i:14-1
+点菜	點菜	diǎncài	order food	i:14-1
+受		shòu	stand, endure, bear; receive	i:14-2
+受不了		shòubuliǎo	can't stand, can't endure	i:14-2
+米		mǐ	uncooked rice; Mi; meter	i:14-2
+米饭	米飯	mǐfàn	cooked rice	i:14-2
+一米八二		yī mǐ bā èr	one meter and eighty-two (centimeters)	i:14-2
+系		xì	relate to	i:14-2,i:14-3
+急		jí	nervous, excited; be nervous, excited; be in a hurry; be worried, anxious	i:14-2,i:18-1,i:22-2
+急事		jíshì	urgent matter	i:14-2
+着急	著急	zháojí	worry, get excited	i:14-2
+别着急	別着急	bié zháojí	don't get excited	i:14-2
+喝		hē	drink	i:14-2
+喝水		hēshuǐ	drink water	i:14-2
+酒		jiǔ	liquor, wine, spirits	i:14-2
+喝酒		hējiǔ	drink an alcoholic beverage	i:14-2
+米酒		mǐjiǔ	rice wine	i:14-2
+白酒		báijiǔ	clear liquor or spirits; white wine	i:14-2
+了		liǎo	be able to	i:14-2
+上菜		shàngcài	bring food to the table	i:14-2
+主食		zhǔshí	staple food	i:14-2
+转系	轉系	zhuǎnxì	transfer to another department	i:14-2
+公用电话	公用電話	gōngyòng diànhuà	public telephone	i:14-2
+桌		zhuō	table; (for banquets)	i:14-3
+分成三桌		fēnchéng sānzhuō	divide into three tables	i:14-3
+桌子		zhuōzi	table	i:14-3
+一张桌子	一張桌子	yìzhāng zhuōzi	a table	i:14-3
+席		xí	feast, banquet; Xi	i:14-3
+酒席		jiǔxí	banquet, feast	i:14-3
+一桌酒席		yìzhuō jiǔxí	a banquet	i:14-3
+主席		zhǔxí	chairperson	i:14-3
+毛主席		Máo Zhǔxí	Chairman Mao	i:14-3
+参	參	cān	participate	i:14-3
+参加	參加	cānjiā	take part in, participate, join	i:14-3
+每		měi	every, each	i:14-3
+每天		měitiān	every day	i:14-3
+每位		měiwèi	each person (polite)	i:14-3
+每人		měirén	each person	i:14-3
+每一个人	每一個人	měiyíge rén	each person	i:14-3
+元		yuán	yuan, dollar; (surname, name of dynasty); Yuan (also Won, a Korean surname); Yuan Dynasty (1271-1368); yuan, dollar (monetary unit)	i:14-3
+五十元		wǔshíyuán	50 yuan	i:14-3
+多少元		duōshǎo yuán	how many dollars?	i:14-3
+美元		Měiyuán	U.S. dollar	i:14-3
+做		zuò	do; make	i:14-3
+做饭	做飯	zuòfàn	cook, make food	i:14-3
+做衣服		zuò yīfu	make clothes	i:14-3
+做买卖	做買賣	zuò mǎimài	do business	i:14-3
+做事		zuòshì	do things, work	i:14-3
+做菜		zuòcài	cook, make food	i:14-3
+做准备	做準備	zuò zhǔnbèi	make preparations	i:14-3
+打算		dǎsuan	plan	i:14-3
+定桌子		dìng zhuōzi	reserve a table	i:14-3
+分成		fēnchéng	divide into	i:14-3
+高级	高級	gāojí	be high-class	i:14-3
+关系	關係	guānxi	relationship, relevance	i:14-3
+中美关系	中美關系	Zhōng-Měi guānxi	U.S.-China relations	i:14-3
+没关系	沒關係	méi guānxi	it doesn't matter	i:14-3
+自		zì	self; from	i:14-4
+己		jǐ	self	i:14-4
+自己		zìjǐ	oneself	i:14-4
+我自己		wǒ zìjǐ	I myself	i:14-4
+风	風	fēng	wind	i:14-4
+味		wèi	taste; smell; flavor	i:14-4
+风味	風味	fēngwèi	local taste; special flavor	i:14-4
+由		yóu	from; by	i:14-4
+由她决定	由她決定	yóu tā juédìng	decided by her	i:14-4
+自由		zìyóu	freedom; be free	i:14-4
+留		liú	keep; leave behind; ask someone to stay	i:14-4,i:19-4
+给她留一个条子	給她留一個條子	gěi tā liú yíge tiáozi	leave a note for her	i:14-4
+留下		liúxià	leave behind	i:14-4
+留学	留學	liúxué	study abroad	i:14-4
+留学生	留學生	liúxuéshēng	student who studies abroad	i:14-4
+北京菜		Běijīng cài	Beijing food	i:14-4
+川菜		Chuāncài	Sichuan food	i:14-4
+东北菜	東北菜	Dōngběi cài	Northeastern Chinese food	i:14-4
+广东菜	廣東菜	Guǎngdōng cài	Cantonese food	i:14-4
+上海菜		Shànghǎi cài	Shanghai food	i:14-4
+台湾菜	台灣菜	Táiwān cài	Taiwanese food	i:14-4
+以便		yǐbiàn	so as to; facilitate	i:14-4
+非		fēi	not; Africa	i:15-1
+南非		Nánfēi	South Africa	i:15-1
+常		cháng	often; common; Chang	i:15-1
+常常		chángcháng	often	i:15-1
+平常		píngcháng	usually, ordinarily	i:15-1
+非常		fēicháng	extremely	i:15-1
+常用字		chángyòngzì	frequently used character	i:15-1
+简	簡	jiǎn	simple; Jian	i:15-1
+单	單	dān	single, alone; odd-numbered; list	i:15-1
+简单	簡單	jiǎndān	be simple	i:15-1
+菜单	菜單	càidān	menu	i:15-1
+单位	單位	dānwèi	work unit; organization	i:15-1
+名单	名單	míngdān	name list, list of names	i:15-1
+单子	單子	dānzi	list	i:15-1
+单号	單號	dānhào	odd number (cf. 349 for even number)	i:15-1
+单人房	單人房	dānrénfáng	single room (as in a hotel)	i:15-1
+句		jù	phrase; sentence	i:15-1
+一句话	一句話	yíjù huà	a phrase; a sentence	i:15-1
+句子		jùzi	sentence	i:15-1
+活		huó	live	i:15-1
+生活		shēnghuó	life; live	i:15-1
+大家		dàjiā	everybody, everyone	i:15-1
+地		de	(adverbial marker)	i:15-1
+同时	同時	tóngshí	at the same time	i:15-1
+各		gè	each, every	i:15-2
+各位		gèwèi	each person (polite)	i:15-2
+各国	各國	gèguó	each country; the various countries	i:15-2
+客		kè	visitor, guest	i:15-2
+客人		kèrén	guest	i:15-2
+主客		zhǔkè	main guest	i:15-2
+不客气	不客氣	bú kèqi	you're welcome	i:15-2
+客家话	客家話	Kèjiā huà	Hakka language	i:15-2
+客家人		Kèjiā rén	Hakka person, Hakka people	i:15-2
+习	習	xí	practice	i:15-2,i:15-3
+惯	慣	guàn	be accustomed to; be used to, be accustomed to	i:15-2
+吃惯	吃慣	chīguàn	be used to eating something	i:15-2
+吃得惯	吃得慣	chīdeguàn	can get used to eating something	i:15-2
+吃不惯	吃不慣	chībuguàn	can't get used to eating something	i:15-2
+习惯	習慣	xíguàn	be accustomed to; custom, habit	i:15-2,i:18-3
+认	認	rèn	recognize; know; admit	i:15-2
+识	識	shí	know; recognize	i:15-2
+认识	認識	rènshi	become acquainted with; recognize; know	i:15-2
+味道		wèidao	taste, flavor	i:15-2
+早就		zǎo jiù	long ago, long since	i:15-2
+主人		zhǔrén	host	i:15-2
+越…越…		yuè…yuè…	the more A the more B	i:15-2
+把		bǎ	take, hold; (measure for things with handles such as umbrellas and knives, and for chairs); take, hold (moves object before verb)	i:15-3
+把书放在桌子上	把書放在桌子上	bǎ shū fàngzai zhuōzishang	put the book on the table	i:15-3
+夫		fū	man; husband	i:15-3
+夫人		fūren	madam, lady; another's wife (polite usage)	i:15-3
+张夫人	張夫人	Zhāng Fūren	Madam Zhang	i:15-3
+表姐夫		biǎojiěfū	husband of older female cousin of a different surname	i:15-3
+感		gǎn	respond; feel; touch, move; affect (emotionally)	i:15-3,i:17-1,i:20-4
+感谢	感謝	gǎnxiè	thank	i:15-3
+及		jí	and; reach	i:15-3
+以及		yǐjí	and	i:15-3
+来得及	來得及	láidejí	have enough time (to reach some place or do something); be able to make it on time	i:15-3
+来不及	來不及	láibují	not have enough time; not be able to make it on time	i:15-3
+更		gèng	even more, more	i:15-3
+笑		xiào	laugh, laugh at	i:15-3
+可笑		kěxiào	be laughable, funny	i:15-3
+笑话	笑話	xiàohua	joke; laugh at, ridicule	i:15-3
+说笑话	說笑話	shuō xiàohua	tell a joke	i:15-3
+吃不下		chībuxià	can't eat	i:15-3
+放上		fàngshang	put on	i:15-3
+中间	中間	zhōngjiān	in the middle	i:15-3
+先…再…		xiān…zài…	first...then...	i:15-3
+学习	學習	xuéxí	learn, study; study, studies	i:15-3
+讲笑话	講笑話	jiǎng xiàohua	tell a joke	i:15-3
+愿	願	yuàn	wish, want	i:15-4
+愿意	願意	yuànyi	like to; be willing to	i:15-4
+当	當	dāng	should; serve as, work as	i:15-4,i:20-3
+当然	當然	dāngrán	of course	i:15-4
+应当	應當	yīngdāng	should, ought	i:15-4
+除		chú	remove	i:15-4
+除了…以外		chúle…yǐwài	besides...; except for...	i:15-4
+除了…之外		chúle…zhīwài	besides...; except for...	i:15-4
+让	讓	ràng	let; make; let, allow; make, cause	i:15-4
+让你久等了	讓你久等了	ràng nǐ jiǔ děngle	made you wait a long time	i:15-4
+调	調	tiáo	adjust; blend	i:15-4
+调酒	調酒	tiáojiǔ	mix cocktails or other alcoholic beverages	i:15-4
+料		liào	material	i:15-4
+料子		liàozi	fabric	i:15-4
+调料	調料	tiáoliào	seasoning	i:15-4
+客气	客氣	kèqi	be polite	i:15-4
+主要		zhǔyào	mainly; main, essential	i:15-4,i:20-4
+而		ér	also, and, yet, but; and, yet, but, moreover	i:16-1
+…而已		…éryǐ	only; and that is all	i:16-1
+且		qiě	moreover, and	i:16-1
+而且		érqiě	moreover, and, also	i:16-1
+不但…而且		búdàn…érqiě	not only...but also	i:16-1
+鱼	魚	yú	fish	i:16-1
+一条鱼	一條魚	yìtiáo yú	a fish	i:16-1
+鱼肉	魚肉	yúròu	the flesh of a fish	i:16-1
+金鱼	金魚	jīnyú	goldfish	i:16-1
+改		gǎi	change; correct	i:16-1
+改错	改錯	gǎicuò	correct mistakes	i:16-1
+改天		gǎitiān	on some other day	i:16-1
+行		háng	row, line; line of business	i:16-1
+改行		gǎiháng	change one's line of work	i:16-1
+务	務	wù	be engaged in; matter, affair; Wu	i:16-1
+服务	服務	fúwù	serve	i:16-1
+员	員	yuán	a person engaged in some field of activity; member	i:16-1
+服务员	服務員	fúwùyuán	attendant, waiter, waitress	i:16-1
+专员	專員	zhuānyuán	specialist	i:16-1
+学员	學員	xuéyuán	student	i:16-1
+便饭	便飯	biànfàn	simple meal	i:16-1
+刚才	剛才	gāngcái	just now	i:16-1
+买单	買單	mǎidān	figure up the bill; bill	i:16-1
+请客	請客	qǐngkè	invite; treat (someone to something)	i:16-1
+一块	一塊	yíkuài	together	i:16-1
+早点	早點	zǎodiǎn	breakfast	i:16-1
+做东	做東	zuòdōng	serve as host	i:16-1
+别客气	別客氣	bié kèqi	don't be polite	i:16-1
+满…的	滿…的	mǎn…-de	quite	i:16-1
+替		tì	replace, substitute; for	i:16-2
+接		jiē	receive, meet, welcome	i:16-2
+接风	接風	jiēfēng	give a welcome dinner	i:16-2
+替…接风	替…接風	tì…jiēfēng	give a welcome dinner for...	i:16-2
+接电话	接電話	jiē diànhuà	receive or take a phone call	i:16-2
+敢		gǎn	dare; be bold	i:16-2
+不敢当	不敢當	bù gǎn dāng	don't dare accept	i:16-2
+量		liàng	capacity, amount	i:16-2
+酒量		jiǔliàng	capacity for drinking alcohol	i:16-2
+深		shēn	deep; be deep; dark (of colors)	i:16-2
+深色		shēnsè	dark in color, dark-colored	i:16-2
+深水		shēn shuǐ	deep water	i:16-2
+石		shí	rock, stone; Shi	i:16-2
+石头	石頭	shítou	stone	i:16-2
+一块石头	一塊石頭	yíkuài shítou	a stone	i:16-2
+不如		bù rú	not as good as; it would be better to	i:16-2
+回到		huídào	come back to	i:16-2
+回来	回來	huílai	come back	i:16-2,i:22-2
+回去		huíqu	go back	i:16-2,i:22-2
+随意	隨意	suíyì	at will; as one pleases; as you like	i:16-2
+预	預	yù	prepare; in advance	i:16-3
+预备	預備	yùbei	prepare	i:16-3
+预备中学	預備中學	yùbei zhōngxué	preparatory high school, prep school	i:16-3
+预报	預報	yùbào	forecast	i:16-3
+天气预报	天氣預報	tiānqi yùbào	weather forecast	i:16-3
+爱	愛	ài	love, like	i:16-3
+爱人	愛人	àiren	spouse, husband, wife	i:16-3
+可爱	可愛	kě'ài	be loveable, cute	i:16-3
+最爱	最愛	zuì'ài	favorite	i:16-3
+步		bù	step, pace	i:16-3
+走一步		zǒu yíbù	walk one step, take a step	i:16-3
+先走一步		xiān zǒu yíbù	lit. take one step first, meaning leave before others	i:16-3
+活到九十九		huódào jiǔshijiǔ	live to be 99	i:16-3
+数	數	shù	number, figure; several	i:16-3
+多数	多數	duōshù	majority	i:16-3
+大多数	大多數	dà duōshù	great majority	i:16-3
+数学	數學	shùxué	mathematics	i:16-3
+算数	算數	suànshù	count	i:16-3
+岁数	歲數	suìshu	age (of a person)	i:16-3
+紧	緊	jǐn	tight, tense	i:16-3
+紧张	緊張	jǐnzhāng	be nervous, intense	i:16-3
+要紧	要緊	yàojǐn	be important	i:16-3
+不要紧	不要緊	bú yàojǐn	be unimportant; never mind	i:16-3
+啊		a	(particle that softens the sentence); (softens the sentence)	i:16-3
+便当	便當	biàndāng	box lunch	i:16-3
+不要客气	不要客氣	búyào kèqi	don't be polite	i:16-3
+吃到		chīdào	succeed in eating	i:16-3
+够得着	夠得著	gòudezháo	be able to reach	i:16-3
+够不着	夠不著	gòubuzháo	be unable to reach	i:16-3
+慢用		màn yòng	take your time eating	i:16-3
+内人	內人	nèirén	one's wife (polite)	i:16-3
+特地		tèdì	especially	i:16-3
+味		wèir	smell, fragrance, aroma	i:16-3
+小吃		xiǎochī	snack	i:16-3
+雨量		yǔliàng	rainfall	i:16-3
+代		dài	substitute for, take the place of; generation; for, on behalf of	i:16-4,i:19-4
+以汽水代酒		yǐ qìshuǐ dài jiǔ	substitute soda for liquor	i:16-4
+代替		dàitì	replace, substitute	i:16-4
+课	課	kè	lesson; class	i:16-4
+上课	上課	shàngkè	have class	i:16-4
+下课	下課	xiàkè	end class	i:16-4
+中文课	中文課	Zhōngwén kè	Chinese class	i:16-4
+第一课	第一課	dìyīkè	lesson one	i:16-4
+代课	代課	dàikè	teach in place of someone	i:16-4
+代课老师	代課老師	dàikè lǎoshī	substitute teacher	i:16-4
+馆	館	guǎn	establishment; hotel; restaurant	i:16-4
+饭馆	飯館	fànguǎn	restaurant	i:16-4
+馆子	館子	guǎnzi	restaurant	i:16-4
+川菜馆子	川菜館子	Chuāncài guǎnzi	Sichuan-style restaurant	i:16-4
+虽	雖	suī	though, although	i:16-4
+虽然	雖然	suīrán	although..., though...	i:16-4
+茶		chá	tea	i:16-4
+喝茶		hēchá	drink tea	i:16-4
+茶馆	茶館	cháguǎn	teahouse	i:16-4
+乐	樂	lè	cheerful, happy, joyful	i:16-4
+快乐	快樂	kuàilè	be happy	i:16-4
+生日快乐	生日快樂	shēngrì kuàilè	birthday happiness, happy birthday	i:16-4
+可乐	可樂	kělè	cola	i:16-4
+可口可乐	可口可樂	Kěkǒu Kělè	Coca-Cola®	i:16-4
+百事可乐	百事可樂	Bǎishì Kělè	Pepsi-Cola®	i:16-4
+比不上		bǐbushàng	not be able to compare	i:16-4
+家常菜		jiācháng cài	home-style cooking	i:16-4
+开水	開水	kāishuǐ	boiled water	i:16-4
+门前清	門前清	ménqiánqīng	lit. clear before the door, finish drinking alcoholic beverages before leaving	i:16-4
+七喜		Qīxǐ	Seven-Up®	i:16-4
+色香味		sè xiāng wèi	color, aroma, and taste	i:16-4
+汽水		qìshuǐ	soda	i:16-4
+以…代…		yǐ…dài…	take A to substitute for B; substitute A for B	i:16-4
+坏	壞	huài	bad; be bad; extremely	i:17-1
+坏人	壞人	huài rén	bad person	i:17-1
+坏事	壞事	huài shì	bad thing, evil deed	i:17-1
+忙坏	忙壞	mánghuài	become extremely busy	i:17-1
+把我忙坏了	把我忙壞了	bǎ wǒ mánghuàile	made me extremely busy	i:17-1
+提		tí	mention	i:17-1
+提前		tíqián	move up (a time or date)	i:17-1
+际	際	jì	border, boundary, edge	i:17-1
+国际	國際	guójì	international	i:17-1
+国际关系	國際關係	guójì guānxi	international relations	i:17-1
+国际学校	國際學校	guójì xuéxiào	international school	i:17-1
+国际和平	國際和平	guójì hépíng	international peace	i:17-1
+音		yīn	sound	i:17-1
+乐	樂	yuè	music	i:17-1
+音乐	音樂	yīnyuè	music	i:17-1
+音乐会	音樂會	yīnyuèhuì	musical performance, concert	i:17-1
+空		kōng	empty; air, sky	i:17-1
+空气	空氣	kōngqì	air, atmosphere	i:17-1
+空		kòng	free time	i:17-1
+有空		yǒukòng	have free time, be free	i:17-1
+趣		qù	interest; interesting	i:17-1
+兴趣	興趣	xìngqu	interest	i:17-1
+对…有兴趣	對…有興趣	duì…yǒu xìngqu	be interested in...	i:17-1
+对…感兴趣	對…感興趣	duì…gǎn xìngqu	be interested in...	i:17-1
+打通		dǎtōng	call and get through	i:17-1
+打不通		dǎbutōng	call but not be able to get through	i:17-1
+没人接	沒人接	méi rén jiē	no one is answering	i:17-1
+总机	總機	zǒngjī	switchboard	i:17-1
+虽然…可是…	雖然…可是…	suīrán…kěshì…	although..., though...	i:17-1
+虽然…但是…	雖然…但是…	suīrán…dànshì…	although..., though...	i:17-1
+占	佔	zhàn	occupy	i:17-2
+替…占一个位子	替…佔一個位子	tì…zhàn yíge wèizi	hold a seat for...	i:17-2
+线	線	xiàn	wire, line, thread	i:17-2
+占线	佔線	zhànxiàn	be busy (of a telephone line)	i:17-2
+告		gào	tell	i:17-2
+诉	訴	sù	tell	i:17-2
+告诉	告訴	gàosu	tell	i:17-2
+挂	掛	guà	hang, hang up	i:17-2
+挂电话	掛電話	guà diànhuà	hang up the phone; make a phone call	i:17-2
+传	傳	chuán	transmit	i:17-2
+传话	傳話	chuánhuà	pass on a message	i:17-2
+传真	傳真	chuánzhēn	facsimile, FAX	i:17-2
+传真机	傳真機	chuánzhēnjī	FAX machine	i:17-2
+分机	分機	fēnjī	extension	i:17-2
+记下来	記下來	jìxialai	write down, note down	i:17-2
+开会	開會	kāihuì	hold or attend a meeting	i:17-2
+留话	留話	liúhuà	leave a message	i:17-2
+手机	手機	shǒujī	cell phone	i:17-2
+正在		zhèng zài	just be in the midst of...	i:17-2
+上来	上來	shànglai	come up; up	i:17-2
+上去		shàngqu	go up; up	i:17-2
+下来	下來	xiàlai	come down; down	i:17-2
+下去		xiàqu	go down; down	i:17-2
+一…就…		yī…jiù…	as soon as...	i:17-2
+一言为定	一言為定	yì-yán-wéi-dìng	be agreed with one word; it's a deal!	i:17-2
+声	聲	shēng	sound; tone	i:17-3
+声音	聲音	shēngyīn	sound; voice	i:17-3
+大声	大聲	dà shēng	in a loud voice	i:17-3
+小声	小聲	xiǎo shēng	in a low voice; quietly	i:17-3
+四声	四聲	sìshēng	the four tones (of Mandarin Chinese)	i:17-3
+第一声	第一聲	dìyīshēng	first tone	i:17-3
+第二声	第二聲	dì'èrshēng	second tone	i:17-3
+第三声	第三聲	dìsānshēng	third tone	i:17-3
+第四声	第四聲	dìsìshēng	fourth tone	i:17-3
+轻声	輕聲	qīngshēng	neutral tone	i:17-3
+调	調	diào	tone; tune; to transfer	i:17-3
+声调	聲調	shēngdiào	tone	i:17-3
+立		lì	stand; establish	i:17-3
+立刻		lìkè	immediately	i:17-3
+红	紅	hóng	red; be red	i:17-3
+红色	紅色	hóngsè	the color red	i:17-3
+红酒	紅酒	hóngjiǔ	red wine	i:17-3
+黄	黃	huáng	yellow; Huang; be yellow	i:17-3
+黄色	黃色	huángsè	the color yellow	i:17-3
+黄河	黃河	Huáng Hé	Yellow River	i:17-3
+黄海	黃海	Huáng Hǎi	Yellow Sea (between China and the Korean Peninsula)	i:17-3
+图	圖	tú	drawing, illustration, map, chart; diagram, chart	i:17-3
+地图	地圖	dìtú	map	i:17-3
+图书馆	圖書館	túshūguǎn	library	i:17-3
+领	領	lǐng	lead; head	i:17-3
+领事	領事	lǐngshì	consul	i:17-3
+总领事	總領事	zǒnglǐngshì	consul general	i:17-3
+领事馆	領事館	lǐngshìguǎn	consulate	i:17-3
+广告	廣告	guǎnggào	advertisement	i:17-3
+客房		kèfáng	living room; guest room, hotel room	i:17-3
+空调	空調	kōngtiáo	air conditioning	i:17-3
+是的		shìde	yes	i:17-3
+听清楚	聽清楚	tīngqīngchu	hear clearly	i:17-3
+听不清楚	聽不清楚	tīngbuqīngchu	can't hear clearly	i:17-3
+阳台	陽台	yángtái	porch	i:17-3
+最好		zuìhǎo	it would be best; had better	i:17-3
+请留言	請留言	qǐng liúyán	Please leave a message.	i:17-3
+床		chuáng	bed	i:17-4
+一张床	一張床	yìzhāng chuáng	a bed	i:17-4
+起床		qǐchuáng	get up from bed	i:17-4
+单人床	單人床	dānrénchuáng	single bed	i:17-4
+双人床	雙人床	shuāngrénchuáng	double bed	i:17-4
+另		lìng	in addition; another	i:17-4
+另外		lìngwài	in addition; another	i:17-4
+另外算		lìngwài suàn	be figured in addition; be extra	i:17-4
+另外一个	另外一個	lìngwài yíge	another one	i:17-4
+怕		pà	fear; be afraid	i:17-4
+可怕		kěpà	be frightful, terrible, horrible	i:17-4
+树	樹	shù	tree	i:17-4
+茶树	茶樹	cháshù	tea tree, tea plant	i:17-4
+树林	樹林	shùlín	woods, forest	i:17-4
+花		huā	flower; spend (money, time)	i:17-4,i:19-1
+菜花		càihuā	cauliflower	i:17-4
+草		cǎo	grass	i:17-4
+一根草		yìgēn cǎo	a blade of grass	i:17-4
+花草		huācǎo	flowers and grass	i:17-4
+别人	別人	biérén	another person; others	i:17-4
+方便		fāngbian	be convenient	i:17-4
+书桌	書桌	shūzhuō	desk	i:17-4
+种	種	zhòng	plant	i:17-4
+总领事馆	總領事館	zǒnglǐngshìguǎn	consulate general	i:17-4
+孩		hái	child	i:18-1
+孩子		háizi	child	i:18-1
+男孩子		nánháizi	boy	i:18-1
+女孩子		nǚháizi	girl	i:18-1
+男孩儿	男孩兒	nánháir	boy	i:18-1
+女孩儿	女孩兒	nǚháir	girl	i:18-1
+小孩		xiǎohái	child	i:18-1
+小孩儿	小孩兒	xiǎoháir	child	i:18-1
+小孩子		xiǎo háizi	small child	i:18-1
+坏孩子	壞孩子	huài háizi	bad child	i:18-1
+马	馬	mǎ	horse; Ma	i:18-1,i:22-4
+司马	司馬	Sīmǎ	Sima (one of the few common two-syllable Chinese surnames)	i:18-1
+马上	馬上	mǎshàng	immediately, right away	i:18-1
+相		xiāng	mutually	i:18-1
+相当	相當	xiāngdāng	rather, pretty, quite	i:18-1
+管		guǎn	control; manage; Guan; control, manage, administer	i:18-1
+严	嚴	yán	stern, severe; Yan (also Om or Eom, a Korean surname)	i:18-1
+重		zhòng	heavy; weight; be heavy	i:18-1
+严重	嚴重	yánzhòng	be serious, grave	i:18-1
+外公		wàigōng	grandfather (maternal)	i:18-1
+问好	問好	wènhǎo	send one's regards to	i:18-1
+屋子		wūzi	room	i:18-1
+小朋友		xiǎo péngyou	child	i:18-1
+总是	總是	zǒngshi	always	i:18-1
+谈	談	tán	chat, talk	i:18-2
+谈话	談話	tánhuà	talk, speak; conversation; statement	i:18-2
+谈完话	談完話	tánwán huà	finish talking	i:18-2
+既		jì	since	i:18-2
+既然		jìrán	since	i:18-2
+既然…就…		jìrán…jiù…	since...	i:18-2
+送		sòng	give (as a present); deliver; see someone out	i:18-2,i:18-3
+使		shǐ	send; envoy; use	i:18-2
+大使		dàshǐ	ambassador	i:18-2
+大使馆	大使館	dàshǐguǎn	embassy	i:18-2
+使用		shǐyòng	use, employ	i:18-2
+希		xī	hope	i:18-2
+望		wàng	hope; watch	i:18-2
+希望		xīwàng	hope	i:18-2
+上街		shàngjiē	go out on the street	i:18-2
+一边	一邊	yìbiān	on the one hand	i:18-2
+抽		chōu	take out, draw out	i:18-3
+抽空		chōukòng	find time (to do something)	i:18-3
+烟	煙	yān	tobacco; cigarette; smoke	i:18-3
+抽烟	抽煙	chōuyān	smoke (cigarettes, etc.)	i:18-3
+香烟	香煙	xiāngyān	cigarette	i:18-3
+一根烟	一根煙	yìgēn yān	a cigarette	i:18-3
+一包烟	一包煙	yìbāo yān	a pack of cigarettes	i:18-3
+一条烟	一條煙	yìtiáo yān	a carton of cigarettes	i:18-3
+吸		xī	inhale, breathe in	i:18-3
+吸烟	吸煙	xīyān	smoke (cigarettes, etc.)	i:18-3
+区	區	qū	area, district, region	i:18-3
+吸烟区	吸煙區	xīyān qū	smoking section	i:18-3
+非吸烟区	非吸煙區	fēixīyān qū	non-smoking section	i:18-3
+地区	地區	dìqū	area, district, region, zone	i:18-3
+山区	山區	shānqū	mountain region	i:18-3
+林区	林區	línqū	forest region	i:18-3
+情		qíng	sentiment; situation, condition	i:18-3
+事情		shìqing	thing, matter	i:18-3
+一件事情		yíjiàn shìqing	a thing, a matter	i:18-3
+心情		xīnqíng	mood, state of mind	i:18-3
+爱情	愛情	àiqíng	love	i:18-3
+帮	幫	bāng	help; gang, clique; gang, clique, group	i:18-3
+帮忙	幫忙	bāngmáng	help	i:18-3
+四人帮	四人幫	Sìrénbāng	Gang of Four	i:18-3
+换句话说	換句話說	huàn jù huà shuō	in other words	i:18-3
+看朋友		kàn péngyou	visit a friend	i:18-3
+看法		kànfǎ	way of looking at something, opinion	i:18-3
+来晚	來晚	láiwǎn	come late	i:18-3
+一点小意思	一點小意思	yìdiǎn xiǎo yìsi	a little something, a gift	i:18-3
+直说	直說	zhí shuō	speak frankly	i:18-3
+一边…一边…	一邊…一邊…	yìbiān…yìbiān…	on the one hand A on the other hand B; do B while doing A	i:18-3
+送给	送給	sònggěi	give someone as a present	i:18-3
+容		róng	allow; appearance; contain; Rong	i:18-4
+易		yì	change; easy; Yi	i:18-4
+容易		róngyi	be easy	i:18-4
+尽	盡	jìn	to the very limit; all; to exhaust	i:18-4
+尽量	盡量	jìnliàng	to the best of one's ability	i:18-4
+尽快	盡快	jìnkuài	as fast as possible	i:18-4
+尽可能	盡可能	jìn kě'néng	try one's best, exert one's maximum effort, to the maximum degree possible	i:18-4
+力		lì	strength; force	i:18-4
+尽力	盡力	jìnlì	do one's best	i:18-4
+力量		lìliang	strength, force	i:18-4
+能力		nénglì	ability, capability	i:18-4
+化		huà	change; melt	i:18-4
+文化		wénhuà	culture	i:18-4
+化学	化學	huàxué	chemistry	i:18-4
+流		liú	flow; spread	i:18-4
+河流		héliú	rivers	i:18-4
+交流		jiāoliú	exchange, interact; exchange, interaction	i:18-4
+打听	打聽	dǎtīng	inquire	i:18-4
+打听到	打聽到	dǎtīngdào	inquire and find out	i:18-4
+请留步	請留步	qǐng liúbù	please don't bother to see me out	i:18-4
+万一	萬一	wànyī	if by chance; in case	i:18-4
+想起来	想起來	xiángqilai	think of	i:18-4
+力气	力氣	lìqi	strength, effort	i:18-4
+考		kǎo	test, take a test	i:19-1
+小考		xiǎokǎo	quiz	i:19-1
+大考		dàkǎo	final examination	i:19-1
+月考		yuèkǎo	monthly test	i:19-1
+期中考		qīzhōngkǎo	mid-term examination	i:19-1
+试	試	shì	try; test	i:19-1
+试试	試試	shìshi	try	i:19-1
+试试看	試試看	shìshi kàn	try and see	i:19-1
+考试	考試	kǎoshì	test, examination; take a test	i:19-1
+期中考试	期中考試	qīzhōng kǎoshì	mid-term examination	i:19-1
+病		bìng	get sick; illness; illness, disease	i:19-1
+大病		dà bìng	major illness	i:19-1
+小病		xiǎo bìng	minor illness	i:19-1
+生病		shēngbìng	become sick	i:19-1,i:22-1
+跑		pǎo	run	i:19-1
+跑来	跑來	pǎolái	run over here, come over	i:19-1
+跑去		pǎoqù	run over there	i:19-1
+跑来跑去	跑來跑去	pǎolái pǎoqù	run all over the place	i:19-1
+跑步		pǎobù	run paces, run; running	i:19-1
+慢跑		mànpǎo	jog; jogging	i:19-1
+飞	飛	fēi	fly	i:19-1
+飞机	飛機	fēijī	airplane	i:19-1
+飞机场	飛機場	fēijīchǎng	airport	i:19-1
+开飞机	開飛機	kāi fēijī	fly an airplane	i:19-1
+坐飞机	坐飛機	zuò fēijī	take an airplane, travel by plane	i:19-1
+船		chuán	boat, ship	i:19-1
+坐船		zuò chuán	take a boat, travel by boat	i:19-1
+工夫		gōngfu	time	i:19-1
+花钱	花錢	huāqián	spend money	i:19-1
+花时间	花時間	huā shíjiān	spend time	i:19-1
+直到		zhí dào	straight up to; until	i:19-1
+人人		rénrén	everybody	i:19-1
+年年		niánnián	every year	i:19-1
+文化交流		wénhuà jiāoliú	cultural exchange	i:19-1
+身		shēn	body; oneself	i:19-2
+体	體	tǐ	body	i:19-2
+身体	身體	shēntǐ	body; health	i:19-2
+简体字	簡體字	jiǎntǐzì	simplified Chinese character	i:19-2
+绩	績	jī	achievement, accomplishment; merit	i:19-2
+成绩	成績	chéngjī	grade (e.g., on a test or in a course); results; achievements	i:19-2
+注		zhù	concentrate on	i:19-2
+注意		zhùyì	pay attention (to)	i:19-2
+注解		zhùjiě	annotation, explanatory note	i:19-2
+于	於	yú	be located at, in, on, to; Yu (also Woo, a Korean surname)	i:19-2
+关于	關於	guānyú	about, concerning	i:19-2
+论	論	lùn	discuss, debate	i:19-2
+论文	論文	lùnwén	thesis, dissertation	i:19-2
+报告	報告	bàogào	report	i:19-2
+学期	學期	xuéqī	semester, term	i:19-2
+学期报告	學期報告	xuéqī bàogào	term paper	i:19-2
+好好儿的	好好兒的	hǎohāorde	well	i:19-2
+来电话	來電話	lái diànhuà	call on the telephone	i:19-2
+学分	學分	xuéfēn	credit, credit hour	i:19-2
+还不是…	還不是…	hái bú shi…	if it isn't...; isn't it just...; it's only because...	i:19-2
+有一点…	有一點…	yǒu yìdiǎn…	be a little... (usually describes something negative or undesirable)	i:19-2
+向		xiàng	toward, to; toward, to, from	i:19-3
+向前走		xiàng qián zǒu	go forward	i:19-3
+向东走	向東走	xiàng dōng zǒu	go east	i:19-3
+向…告别	向…告別	xiàng…gàobié	bid farewell to	i:19-3
+内向	內向	nèixiàng	be introverted	i:19-3
+外向		wàixiàng	be extroverted	i:19-3
+眼		yǎn	eye	i:19-3
+左眼		zuǒyǎn	left eye	i:19-3
+右眼		yòuyǎn	right eye	i:19-3
+看他一眼		kàn tā yì yǎn	look at him (lit. look at him with one eye)	i:19-3
+转眼	轉眼	zhuǎnyǎn	blink the eyes; glance; in the blink of an eye	i:19-3
+连	連	lián	even; link, connect; Lian	i:19-3
+连…都…	連…都…	lián…dōu…	even...	i:19-3
+连…也…	連…也…	lián…yě…	even...	i:19-3
+大连	大連	Dàlián	Dalian (city in Liaoning Province)	i:19-3
+利		lì	sharp (e.g., a knife); benefit	i:19-3
+流利		liúlì	be fluent	i:19-3
+意大利		Yìdàlì	Italy	i:19-3
+意大利语	意大利語	Yìdàlìyǔ	Italian language	i:19-3
+产	產	chǎn	produce	i:19-3
+生产	生產	shēngchǎn	produce, manufacture, make	i:19-3
+出产	出產	chūchǎn	produce, manufacture, make	i:19-3
+产品	產品	chǎnpǐn	product	i:19-3
+义	義	yì	righteousness	i:19-3
+主义	主義	zhǔyì	doctrine	i:19-3
+共产主义	共產主義	Gòngchǎn Zhǔyì	Communism	i:19-3
+告别	告別	gàobié	bid farewell, take leave	i:19-3
+语法	語法	yǔfǎ	grammar	i:19-3
+成绩单	成績單	chéngjìdān	transcript	i:19-3
+责	責	zé	duty, responsibility	i:19-4
+任		rèn	duty; bear (a burden)	i:19-4
+任		Rén	Ren (also Im or Rim, a Korean surname)	i:19-4
+责任	責任	zérèn	responsibility	i:19-4
+尽责任	盡責任	jìn zérèn	fulfill a responsibility	i:19-4
+应尽的责任	應盡的責任	yīngjìnde zérèn	a responsibility that one should carry out	i:19-4
+父		fù	father	i:19-4
+母		mǔ	mother; female	i:19-4
+父母		fùmǔ	parents	i:19-4
+师母	師母	shīmǔ	wife of one's teacher	i:19-4
+教		jiào	teach; teaching; religion	i:19-4
+教学有方	教學有方	jiào-xué-yǒu-fāng	have an especially effective method for teaching	i:19-4
+教员	教員	jiàoyuán	instructor	i:19-4
+教书	教書	jiāoshū	teach	i:19-4
+信		xìn	letter; have faith in, believe; Xin	i:19-4
+来信	來信	láixìn	send a letter (to where speaker is)	i:19-4
+明信片		míngxìnpiàn	picture postcard	i:19-4
+回信		huíxìn	respond with a letter	i:19-4
+信用		xìnyòng	credit; trustworthiness	i:19-4
+相信		xiāngxìn	believe, believe in	i:19-4
+进步	進步	jìnbù	progress	i:19-4
+哪儿的话	哪兒的話	nǎrde huà	not at all	i:19-4
+说实在的	說實在的	shuō shízàide	to tell the truth	i:19-4
+要不是		yào bú shi…	if not..., if it weren't for...	i:19-4
+代…向…问好	代…向…問好	dài…xiàng…wènhǎo	on behalf of A convey regards to B	i:19-4
+唱		chàng	sing	i:20-1
+歌		gē	song	i:20-1
+一首歌		yìshǒu gē	a song	i:20-1
+唱歌		chànggē	sing songs	i:20-1
+怪		guài	blame; strange; be strange	i:20-1
+难怪	難怪	nánguài	no wonder	i:20-1
+怪不得		guàibudé	no wonder that	i:20-1
+观	觀	guān	look at	i:20-1
+参观	參觀	cānguān	visit (as a tourist or observer)	i:20-1
+画	畫	huà	paint; painting	i:20-1
+一张画	一張畫	yìzhāng huà	a painting	i:20-1
+画画	畫畫	huàhuà	paint a painting	i:20-1
+国画	國畫	guóhuà	traditional Chinese painting	i:20-1
+山水画	山水畫	shānshuǐ huà	landscape painting	i:20-1
+照		zhào	shine; illuminate; take (photographs)	i:20-1
+照相		zhàoxiàng	take a photograph	i:20-1
+照相机	照相機	zhàoxiàngjī	camera	i:20-1
+照相馆	照相館	zhàoxiàngguǎn	photo studio, photo shop	i:20-1
+爱好	愛好	àihào	hobby, interest	i:20-1
+调子	調子	diàozi	tune, melody	i:20-1
+书法	書法	shūfǎ	calligraphy	i:20-1
+小说	小說	xiǎoshuō	novel	i:20-1
+写东西	寫東西	xiě dōngxi	write things, write	i:20-1
+研		yán	grind; study	i:20-2
+究		jiū	study	i:20-2
+研究		yánjiū	study, research	i:20-2
+中国研究	中國研究	Zhōngguo Yánjiū	Chinese Studies	i:20-2
+美国研究	美國研究	Měiguo Yánjiū	American Studies	i:20-2
+近东研究	近東研究	Jìndōng Yánjiū	Near Eastern Studies	i:20-2
+对…有研究	對…有研究	duì…yǒu yánjiū	be an expert in..., have expertise in...	i:20-2
+研究生		yánjiūshēng	graduate student	i:20-2
+研究所		yánjiūsuǒ	graduate school	i:20-2
+懂		dǒng	understand	i:20-2,i:20-3
+民		mín	people	i:20-2
+人民		rénmín	people	i:20-2
+民国…年	民國…年	Mínguó…nián	in the...year of the Republic	i:20-2
+原住民		yuánzhùmín	native people	i:20-2
+美国的原住民	美國的原住民	Měiguóde yuánzhùmín	Native American	i:20-2
+华	華	huá	China	i:20-2
+华	華	Huà	Hua (Note the tone here is Tone Four.)	i:20-2
+华人	華人	Huárén	Chinese person; Chinese people	i:20-2
+中华民国	中華民國	Zhōnghuá Mínguó	Republic of China (official name of Taiwan, and from 1912–49 the name for all of China)	i:20-2
+亲	親	qīn	parent, relative; to kiss	i:20-2
+父亲	父親	fùqīn	father	i:20-2
+母亲	母親	mǔqīn	mother	i:20-2
+父母亲	父母親	fùmǔqīn	parents	i:20-2
+亲人	親人	qīnrén	family member	i:20-2
+分之		…fēnzhī…	(pattern for fractions)	i:20-2
+百分之		bǎifēnzhī…	...percent	i:20-2
+共和国	共和國	gònghéguó	republic	i:20-2
+有用		yǒuyòng	be useful	i:20-2
+没有用	沒有用	méiyou yòng	not have any use	i:20-2
+正好		zhènghǎo	just; as it happens	i:20-2
+传	傳	zhuàn	chronicle; biography	i:20-2
+中华人民共和国	中華人民共和國	Zhōnghuá Rénmín Gònghéguó	People's Republic of China	i:20-2
+影		yǐng	shadow; image; film	i:20-3
+电影	電影	diànyǐng	movie	i:20-3
+看电影	看電影	kàn diànyǐng	see a movie	i:20-3
+看场电影	看場電影	kàn chǎng diànyǐng	see a showing of a movie	i:20-3
+新		xīn	new, fresh; be new, fresh	i:20-3
+新年		xīn nián	New Year	i:20-3
+故		gù	cause, reason; therefore	i:20-3
+故事		gùshi	story	i:20-3
+说故事	說故事	shuō gùshi	tell a story	i:20-3
+讲故事	講故事	jiǎng gùshi	tell a story	i:20-3
+将	將	jiāng	will, be about to; take	i:20-3
+将来	將來	jiānglái	in the future	i:20-3
+计	計	jì	calculate; plan; Ji	i:20-3
+计算机	計算機	jìsuànjī	computer; calculator	i:20-3
+划	劃	huà	plan	i:20-3
+计划	計劃	jìhua	plan	i:20-3
+画家	畫家	huàjiā	painter (artist)	i:20-3
+小说家	小說家	xiǎoshuōjiā	novelist	i:20-3
+音乐家	音樂家	yīnyuèjiā	musician	i:20-3
+名叫		míng jiào	be named	i:20-3
+年代		niándài	decade	i:20-3
+片子		piānzi	film, movie	i:20-3
+生意		shēngyì	business	i:20-3
+做生意		zuò shēngyì	engage in business, do business	i:20-3
+听懂	聽懂	tīngdǒng	understand by hearing	i:20-3
+看懂		kàndǒng	understand by reading	i:20-3
+人民日报	人民日報	Rénmín Rìbào	People's Daily (name of a newspaper)	i:20-3
+类	類	lèi	kind, type; kind, type, category	i:20-4
+这类	這類	zhèilèi	this kind	i:20-4
+那类	那類	nèilèi	that kind	i:20-4
+哪类	哪類	něilèi	which kind?	i:20-4
+人类学	人類學	rénlèixué	anthropology	i:20-4
+人类	人類	rénlèi	mankind, humanity	i:20-4
+排		pái	row, line	i:20-4
+第八排		dìbāpái	Row 8	i:20-4
+第几排	第幾排	dìjǐpái	which row?	i:20-4
+排行		páiháng	(refers to one's rank or order in a family)	i:20-4
+楼	樓	lóu	building; floor	i:20-4
+上楼	上樓	shànglóu	go upstairs	i:20-4
+下楼	下樓	xiàlóu	go downstairs	i:20-4
+楼上	樓上	lóushàng	upstairs	i:20-4
+楼下	樓下	lóuxià	downstairs	i:20-4
+三楼	三樓	sānlóu	third floor	i:20-4
+专家楼	專家樓	zhuānjiā lóu	(foreign) experts building	i:20-4
+部		bù	part, section; (measure for films)	i:20-4
+部分		bùfen	part, portion	i:20-4
+大部分		dà bùfen	majority, greater part, most	i:20-4
+外交部		Wàijiāo Bù	Foreign Ministry	i:20-4
+东部	東部	dōngbù	eastern part (of an area), the East	i:20-4
+南部		nánbù	southern part (of an area), the South	i:20-4
+西部		xībù	western part (of an area), the West	i:20-4
+北部		běibù	northern part (of an area), the North	i:20-4
+中部		zhōngbù	central part (of an area)	i:20-4
+理		lǐ	pay attention to	i:20-4
+理解		lǐjiě	understand; understanding	i:20-4
+经理	經理	jīnglǐ	manager	i:20-4
+总经理	總經理	zǒngjīnglǐ	general manager	i:20-4
+地理		dìlǐ	geography	i:20-4
+物理		wùlǐ	physics	i:20-4
+心理学	心理學	xīnlǐxué	psychology	i:20-4
+心理学家	心理學家	xīnlǐxuéjiā	psychologist	i:20-4
+它		tā	it	i:20-4
+把它放在这儿吧	把它放在這兒吧	Bǎ ta fàngzai zhèr ba	Put it here.	i:20-4
+爱情片	愛情片	àiqíngpiàn	romantic movie	i:20-4
+北京图书馆	北京圖書館	Běijīng Túshūguǎn	Beijing Library	i:20-4
+从来	從來	cónglái	all along, always; never (in negative sentences)	i:20-4
+电影明星	電影明星	diànyǐng míngxīng	movie star	i:20-4
+明白		míngbai	understand	i:20-4
+内容	內容	nèiróng	content	i:20-4
+听不太明白	聽不太明白	tīngbutàimíngbai	can't understand very well	i:20-4
+新年快乐	新年快樂	Xīnnián kuàilè	Happy New Year!	i:20-4
+从来没…过	從來沒…過	cónglái méi…-guo	have never ever before...	i:20-4
+球		qiú	ball, globe	i:21-1
+打球		dǎqiú	play a ball game	i:21-1
+排球		páiqiú	volleyball	i:21-1
+球鞋		qiúxié	sneakers, athletic shoes	i:21-1
+队	隊	duì	team, group	i:21-1
+校队	校隊	xiàoduì	school team	i:21-1
+球队	球隊	qiúduì	ball-playing team	i:21-1
+运	運	yùn	move, transport	i:21-1
+运气	運氣	yùnqi	luck	i:21-1
+运动	運動	yùndòng	sport, exercise, athletics	i:21-1
+运动鞋	運動鞋	yùndòng xié	athletic shoes	i:21-1
+功		gōng	merit; achievement	i:21-1
+成功		chénggōng	succeed	i:21-1
+功夫		gōngfū	kung fu (type of martial art)	i:21-1
+中国功夫	中國功夫	Zhōngguo gōngfū	Chinese kung fu (type of martial art)	i:21-1
+用功		yònggōng	be hardworking, studious	i:21-1
+功课	功課	gōngkè	homework; schoolwork	i:21-1
+室		shì	room	i:21-1
+室友		shìyǒu	roommate, dorm mate	i:21-1
+办公室	辦公室	bàngōngshì	office	i:21-1
+教室		jiàoshì	classroom	i:21-1
+地下室		dìxiàshì	basement	i:21-1
+倒		dào	on the contrary, and yet; on the contrary, but, and yet	i:21-1,i:22-4
+倒是		dàoshi	actually; to the contrary	i:21-1
+比方说	比方說	bǐfāng shuō	for example	i:21-1
+比如		bǐrú	for example	i:21-1
+比如说	比如說	bǐrú shuō	for example	i:21-1
+个子	個子	gèzi	stature, build	i:21-1
+公园	公園	gōngyuán	a park	i:21-1
+哪些		nǎxiē	which ones? which?	i:21-1
+太极	太極	tàijí	t'ai chi	i:21-1
+三四八室		sān sì bā shì	Room 348	i:21-1
+假		jià	vacation, leave	i:21-2
+假日		jiàrì	holiday, day off	i:21-2
+放假		fàngjià	take a vacation	i:21-2
+请假	請假	qǐngjià	request leave	i:21-2
+假如		jiǎrú	if	i:21-2
+假如…的话	假如…的話	jiǎrú…-de huà	if...	i:21-2
+春		chūn	spring	i:21-2
+春假		chūnjià	spring vacation	i:21-2
+春天		chūntiān	spring	i:21-2
+春节	春節	Chūnjié	Spring Festival, Chinese New Year	i:21-2
+整		zhěng	exact (of clock times)	i:21-2,i:21-3
+育		yù	education	i:21-2
+教育		jiàoyù	education	i:21-2
+体育	體育	tǐyù	physical education	i:21-2
+体育馆	體育館	tǐyùguǎn	gymnasium	i:21-2
+社		shè	society; organized body	i:21-2
+社会	社會	shèhuì	society	i:21-2
+社会学	社會學	shèhuìxué	sociology	i:21-2
+社会主义	社會主義	shèhuì zhǔyì	socialism	i:21-2
+手球社		shǒuqiú shè	handball club	i:21-2
+国乐社	國樂社	Guóyuè shè	Chinese music club	i:21-2
+山地服务社	山地服務社	shāndì fúwù shè	mountain service club	i:21-2
+团	團	tuán	group; organization	i:21-2
+社团	社團	shètuán	organization; club	i:21-2
+记者团	記者團	jìzhě tuán	reporters group (name of college club)	i:21-2
+团体	團體	tuántǐ	group	i:21-2
+加入		jiārù	join	i:21-2
+年轻人	年輕人	niánqīng rén	young person	i:21-2
+中年		zhōngnián	middle age	i:21-2
+中年人		zhōngnián rén	middle-aged person or people	i:21-2
+老年		lǎonián	old age	i:21-2
+老年人		lǎonián rén	old person or people	i:21-2
+中老年人		zhōnglǎonián rén	middle-aged and elderly people	i:21-2
+手球		shǒuqiú	handball	i:21-2
+对…来说	對…來說	duì…lái shuō	as regards..., for..., to...	i:21-2
+世		shì	generation; world	i:21-3
+界		jiè	boundary; circles	i:21-3
+世界		shìjiè	world	i:21-3
+世界第一		shìjiè dìyī	number one in the world	i:21-3
+全世界		quán shìjiè	the whole world	i:21-3
+世界上		shìjièshang	in the world	i:21-3
+世界有名		shìjiè yǒumíng	be world-famous	i:21-3
+世界和平		shìjiè hépíng	world peace	i:21-3
+目		mù	eye	i:21-3
+节目	節目	jiémù	program	i:21-3
+价目表	價目表	jiàmùbiǎo	price list	i:21-3
+视	視	shì	look at, regard, inspect	i:21-3
+电视	電視	diànshì	television	i:21-3
+看电视	看電視	kàn diànshì	watch television	i:21-3
+电视台	電視台	diànshìtái	television station	i:21-3
+电视节目	電視節目	diànshì jiémù	television program	i:21-3
+电视机	電視機	diànshìjī	television set, TV set	i:21-3
+电视记者	電視記者	diànshì jìzhě	television reporter, television journalist	i:21-3
+强	強	qiáng	strong, powerful; superior; Qiang (also Khang, a Korean surname); be strong, powerful	i:21-3
+强队	強隊	qiáng duì	strong team	i:21-3
+足		zú	foot; enough	i:21-3
+足球		zúqiú	soccer (lit. football)	i:21-3
+足球队	足球隊	zúqiú duì	soccer team	i:21-3
+足球社		zúqiú shè	soccer club	i:21-3
+二比一		èr bǐ yī	2 to 1	i:21-3
+法国对日本	法國對日本	Fǎguo duì Rìběn	France vs. Japan	i:21-3
+难说	難說	nánshuō	hard to say	i:21-3
+三平		sān píng	3 to 3; 3 tied	i:21-3
+晚会	晚會	wǎnhuì	evening party	i:21-3
+有名		yǒumíng	be famous	i:21-3
+调整	調整	tiáozhěng	adjust	i:21-3
+底		dǐ	bottom, base; ground	i:21-4
+到底		dàodǐ	after all, really	i:21-4
+底下		dǐxia	underneath	i:21-4
+桌子底下		zhuōzi dǐxia	underneath the table	i:21-4
+年底		niándǐ	end of the year	i:21-4
+月底		yuèdǐ	end of the month	i:21-4
+建		jiàn	establish, build	i:21-4
+建成		jiànchéng	build so that something is completed, build, construct	i:21-4
+修		xiū	build, repair; study, take (a course); study, take (courses)	i:21-4,i:22-4
+修起来	修起來	xiūqilai	in the building of something	i:21-4
+主修		zhǔxiū	major in; major	i:21-4
+修建		xiūjiàn	build, construct	i:21-4
+靠		kào	depend on, lean on	i:21-4
+可靠		kěkào	be reliable, dependable	i:21-4
+战	戰	zhàn	battle, war	i:21-4
+战国时代	戰國時代	Zhànguó Shídài	Warring States Period	i:21-4
+第一次世界大战	第一次世界大戰	Dì'yīcì Shìjiè Dàzhàn	World War I	i:21-4
+第二次世界大战	第二次世界大戰	Dì'èrcì Shìjiè Dàzhàn	World War II	i:21-4
+争	爭	zhēng	compete; fight	i:21-4
+战争	戰爭	zhànzhēng	war	i:21-4
+战争片	戰爭片	zhànzhēngpiàn	war film	i:21-4
+公里		gōnglǐ	kilometer	i:21-4
+可真够不容易的	可真夠不容易的	kě zhēn gòu bù róngyide	really quite hard	i:21-4
+可不是		kě bú shì	that's for sure	i:21-4
+人工		réngōng	human labor	i:21-4
+时代	時代	shídài	period	i:21-4
+算上		suànshang	include; count	i:21-4
+算得上		suàndeshang	can be regarded as	i:21-4
+够…的	夠…的	gòu…-de	quite... , rather...	i:21-4
+医	醫	yī	medical doctor; heal	i:22-1
+医生	醫生	yīshēng	medical doctor	i:22-1
+西医	西醫	Xīyī	Western medicine; doctor of Western medicine	i:22-1
+中医	中醫	Zhōngyī	traditional Chinese medicine; doctor of traditional Chinese medicine	i:22-1
+医学	醫學	yīxué	medicine, medical science	i:22-1
+院		yuàn	courtyard; institute; branch of government	i:22-1
+院子		yuànzi	courtyard, yard	i:22-1
+医院	醫院	yīyuàn	hospital	i:22-1
+住院		zhùyuàn	be in a hospital, be hospitalized	i:22-1
+电影院	電影院	diànyǐngyuàn	movie theater	i:22-1
+研究院		yánjiūyuàn	research institute; graduate school	i:22-1
+医学院	醫學院	yīxuéyuàn	medical school	i:22-1
+变	變	biàn	change, transform; change, be transformed	i:22-1
+变成	變成	biànchéng	turn into, become	i:22-1
+变化	變化	biànhuà	change	i:22-1
+许	許	xǔ	permit; Xu, Hsu (also Heo or Ho, a Korean surname)	i:22-1
+也许	也許	yěxǔ	perhaps, maybe	i:22-1
+志		zhì	aspiration; ideal	i:22-1
+同志		tóngzhì	comrade (politically); fellow gay person	i:22-1
+英		yīng	hero; England, English; Ying	i:22-1
+英国	英國	Yīngguo	Britain, England	i:22-1
+英国人	英國人	Yīngguo rén	Englishman, citizen of England	i:22-1
+英文		Yīngwén	English language	i:22-1
+英语	英語	Yīngyǔ	English language	i:22-1
+英里		yīnglǐ	mile	i:22-1
+马英九	馬英九	Mǎ Yīngjiǔ	Ma Ying-jeou (President of Taiwan, R.O.C., 2008– )	i:22-1
+不大		bú dà	not very much; not very well	i:22-1
+大		dài	(only in 大夫) doctor	i:22-1
+大夫		dàifu	doctor	i:22-1
+看病		kànbìng	see a doctor; see a patient	i:22-1
+气温	氣溫	qìwēn	temperature	i:22-1
+用不着	用不著	yòngbuzháo	do not need to	i:22-1
+早晚		zǎowǎn	morning and evening; sooner or later	i:22-1
+转成	轉成	zhuǎnchéng	turn into	i:22-1
+偷		tōu	steal; stealthily, secretly	i:22-2
+小偷		xiǎotōu	thief	i:22-2
+偷看		tōukàn	secretly look at, steal a glance at, peek at	i:22-2
+赶	趕	gǎn	rush, hurry, make a dash for; rush, hurry, catch up	i:22-2
+赶到	趕到	gǎndào	rush to a place	i:22-2
+尽快赶到	盡快趕到	jìnkuài gǎndào	rush as quickly as possible to a place	i:22-2
+赶快	趕快	gǎnkuài	quickly	i:22-2
+读	讀	dú	read, read aloud; study	i:22-2,i:22-3
+读者	讀者	dúzhě	reader	i:22-2
+护	護	hù	protect, guard	i:22-2
+护照	護照	hùzhào	passport	i:22-2
+保护	保護	bǎohù	protect	i:22-2
+皮		pí	skin; leather	i:22-2
+皮包		píbāo	purse	i:22-2
+皮带	皮帶	pídài	belt	i:22-2
+皮鞋		píxié	leather shoes	i:22-2
+皮鞋厂	皮鞋廠	píxié chǎng	leather shoe factory	i:22-2
+被		bèi	quilt; by (indicates passive); (indicates passive)	i:22-2
+被打了		bèi dǎle	was hit	i:22-2
+被偷了		bèi tōule	was stolen	i:22-2
+被她拿走了		bèi tā názǒule	was taken away by her	i:22-2
+被子		bèizi	quilt	i:22-2
+国语中心	國語中心	Guóyǔ Zhōngxīn	Mandarin Training Center	i:22-2
+找回来	找回來	zhǎohuílai	find and get back	i:22-2
+跑回去		pǎohuíqu	run back	i:22-2
+跑到		pǎodào	run to	i:22-2
+钱包	錢包	qiánbāo	wallet	i:22-2
+师大	師大	Shīdà	National Taiwan Normal University	i:22-2
+证件	證件	zhèngjiàn	identification papers, ID	i:22-2
+读研究生	讀研究生	dú yánjiūshēng	study as a graduate student	i:22-2
+非…不可		fēi…bù kě	must	i:22-2
+掉		diào	fall, drop; lose; lose, misplace; away	i:22-3
+跑掉		pǎodiào	run off, run away	i:22-3
+死掉		sǐdiào	die	i:22-3
+忘掉		wàngdiào	forget	i:22-3
+卖掉	賣掉	màidiào	sell off	i:22-3
+火		huǒ	fire	i:22-3
+火车	火車	huǒchē	train	i:22-3
+火山		huǒshān	volcano	i:22-3
+火山口		huǒshānkǒu	crater of a volcano	i:22-3
+检	檢	jiǎn	examine	i:22-3
+体检	體檢	tǐjiǎn	physical examination	i:22-3
+查		chá	examine, check	i:22-3
+查		Zhā	Zha	i:22-3
+危		wēi	danger; Wei	i:22-3
+险	險	xiǎn	danger	i:22-3
+危险	危險	wēixiǎn	be dangerous; danger	i:22-3
+没错	沒錯	méi cuò	that's right	i:22-3
+国家	國家	guójiā	country	i:22-3
+还	還	huán	give back (Note that the character is in this sense pronounced huán, not hái.)	i:22-3
+还给	還給	huángěi	give back to	i:22-3
+没什么	沒什麼	méi shénme	You're welcome	i:22-3
+学生证	學生證	xuéshēngzhèng	student ID	i:22-3
+应该的	應該的	yīnggāide	something one ought to do, of course	i:22-3
+读书	讀書	dúshū	study	i:22-3
+查字		cházì	look up characters	i:22-3
+伤	傷	shāng	wound, injury; injure, hurt	i:22-4
+受伤	受傷	shòushāng	suffer injury, be hurt	i:22-4
+破		pò	break, tear, split	i:22-4
+打破		dǎpò	break, smash	i:22-4
+破坏	破壞	pòhuài	destroy, damage	i:22-4
+结	結	jié	tie; knot	i:22-4
+结果	結果	jiéguǒ	as a result, in the end; result	i:22-4
+打结	打結	dǎjié	tie a knot	i:22-4
+打中国结	打中國結	dǎ Zhōngguo jié	tie Chinese-style knots	i:22-4
+发	發	fā	put forth, issue, distribute	i:22-4
+发生	發生	fāshēng	happen	i:22-4
+发票	發票	fāpiào	receipt, itemized bill	i:22-4
+发音	發音	fāyīn	pronunciation	i:22-4
+发明	發明	fāmíng	invent; invention	i:22-4
+发现	發現	fāxiàn	discover; discovery	i:22-4
+费	費	fèi	spend; expense; Fei	i:22-4
+修车费	修車費	xiūchēfèi	cost of repairing a vehicle	i:22-4
+水费	水費	shuǐfèi	water fee	i:22-4
+电费	電費	diànfèi	electricity fee	i:22-4
+水电费	水電費	shuǐdiànfèi	water and electricity fee	i:22-4
+破费	破費	pòfèi	go to great expense	i:22-4
+费用	費用	fèiyòng	expenses, cost, fee	i:22-4
+小费	小費	xiǎofèi	tip, gratuity	i:22-4
+费城	費城	Fèichéng	Philadelphia	i:22-4
+合		hé	be in accord with	i:22-4
+合算		hésuàn	be worthwhile; reasonable (in price)	i:22-4
+合身		héshēn	be well-fitting (of clothes)	i:22-4
+合作		hézuò	cooperate; cooperation	i:22-4
+得了		…déle	...and that will do	i:22-4
+算了		suànle	forget about it	i:22-4
+马路	馬路	mǎlù	road	i:22-4
+过马路	過馬路	guò mǎlù	cross the road	i:22-4
+修车	修車	xiūchē	repair a vehicle	i:22-4
+样儿	樣兒	yàngr	appearance, shape	i:22-4
+一路平安		yílù píng'ān	have a good trip, bon voyage (lit. all along the way, peace)	i:22-4
+自行车	自行車	zìxíngchē	bicycle	i:22-4
+检查	檢查	jiǎnchá	inspect, examine; inspection	i:22-4
+查号台	查號台	cháhàotái	information, directory assistance	i:22-4
+怪…的		guài…-de	quite, rather	i:22-4
